@@ -1,0 +1,23 @@
+{
+  "model": "bert",
+  "timestamp": "20260407-200548",
+  "run_id": "c6c18df5",
+  "split": {
+    "strategy": "stratified_train_test",
+    "random_state": 42,
+    "test_size": 0.2,
+    "dataset": "C:\\Users\\obada\\Desktop\\Intent-Detection-for-Travel-Chatbots-main\\data\\splits\\train.jsonl",
+    "train_count": 210,
+    "test_count": 60,
+    "split_source": "prepared_splits",
+    "leakage_check": "evaluation executed on holdout split; no fit on test labels",
+    "run_id": "c6c18df5"
+  },
+  "metrics": {
+    "accuracy": 0.95,
+    "macro_f1": 0.9479487179487179,
+    "weighted_f1": 0.9479487179487179,
+    "macro_precision": 0.9547619047619047,
+    "macro_recall": 0.95
+  }
+}

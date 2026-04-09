@@ -1,0 +1,333 @@
+{"text":"What time does my calculus class start on Monday?","label":"ask_schedule"}
+{"text":"Can you tell me the schedule for the fall semester?","label":"ask_schedule"}
+{"text":"When is my biology lab scheduled this week?","label":"ask_schedule"}
+{"text":"What are the class hours for the computer science department?","label":"ask_schedule"}
+{"text":"How can I find my course timetable for this semester?","label":"ask_schedule"}
+{"text":"Is there a way to check when my classes meet?","label":"ask_schedule"}
+{"text":"What time does Professor Smith's class begin?","label":"ask_schedule"}
+{"text":"Are there any evening classes available for engineering students?","label":"ask_schedule"}
+{"text":"When does the spring semester schedule get released?","label":"ask_schedule"}
+{"text":"What days does my statistics class meet?","label":"ask_schedule"}
+{"text":"Can I see the weekly schedule for the math department?","label":"ask_schedule"}
+{"text":"What is the schedule for final exams this term?","label":"ask_schedule"}
+{"text":"When do morning classes typically start on campus?","label":"ask_schedule"}
+{"text":"Is my chemistry class on Tuesday or Thursday?","label":"ask_schedule"}
+{"text":"How do I access my class schedule online?","label":"ask_schedule"}
+{"text":"When is the next orientation session for new students?","label":"ask_schedule"}
+{"text":"What time does registration open for next semester?","label":"ask_schedule"}
+{"text":"Are there weekend classes offered for part-time students?","label":"ask_schedule"}
+{"text":"When does the first week of classes begin?","label":"ask_schedule"}
+{"text":"What is the meeting time for the economics seminar?","label":"ask_schedule"}
+{"text":"Can you show me the timetable for my major?","label":"ask_schedule"}
+{"text":"When does my programming course meet each week?","label":"ask_schedule"}
+{"text":"How many hours per week is a three-credit course?","label":"ask_schedule"}
+{"text":"Is there a schedule change for the holiday week?","label":"ask_schedule"}
+{"text":"What time is the undergraduate advising session?","label":"ask_schedule"}
+{"text":"When are office hours for the registrar?","label":"ask_schedule"}
+{"text":"Does the physics lab have a fixed weekly schedule?","label":"ask_schedule"}
+{"text":"What time does the student center open in the morning?","label":"ask_schedule"}
+{"text":"Can I get a copy of the academic calendar for this year?","label":"ask_schedule"}
+{"text":"What is the class schedule for next week?","label":"ask_schedule"}
+{"text":"How do I register for classes next semester?","label":"ask_registration"}
+{"text":"What is the process for enrolling in a new course?","label":"ask_registration"}
+{"text":"Can I add a class after the semester has already started?","label":"ask_registration"}
+{"text":"How do I drop a course without a penalty?","label":"ask_registration"}
+{"text":"What is the deadline to register for spring classes?","label":"ask_registration"}
+{"text":"I need help with course enrollment, who should I contact?","label":"ask_registration"}
+{"text":"Can international students register online?","label":"ask_registration"}
+{"text":"How many credits can I register for in one semester?","label":"ask_registration"}
+{"text":"What documents do I need to enroll as a new student?","label":"ask_registration"}
+{"text":"Is there a waitlist for full classes?","label":"ask_registration"}
+{"text":"How do I get permission to take an overload of credits?","label":"ask_registration"}
+{"text":"Can I register for a course from another department?","label":"ask_registration"}
+{"text":"What happens if I miss the registration window?","label":"ask_registration"}
+{"text":"How do I change my major after enrolling?","label":"ask_registration"}
+{"text":"Where do I go to sign up for elective courses?","label":"ask_registration"}
+{"text":"Can I register for graduate courses as an undergraduate?","label":"ask_registration"}
+{"text":"How do I register for an independent study?","label":"ask_registration"}
+{"text":"Is online registration available for all programs?","label":"ask_registration"}
+{"text":"I forgot to register for a required class, what should I do?","label":"ask_registration"}
+{"text":"What is the process to withdraw from the university?","label":"ask_registration"}
+{"text":"Can I take classes at another university and transfer the credits?","label":"ask_registration"}
+{"text":"How do I register for internship credit?","label":"ask_registration"}
+{"text":"What is the minimum number of credits to be a full-time student?","label":"ask_registration"}
+{"text":"How do I get a registration pin from my advisor?","label":"ask_registration"}
+{"text":"When does early registration open for seniors?","label":"ask_registration"}
+{"text":"Can I audit a class without getting credit?","label":"ask_registration"}
+{"text":"How do I swap one course for another during the add/drop period?","label":"ask_registration"}
+{"text":"What do I need to complete before I can register for next term?","label":"ask_registration"}
+{"text":"Is there a fee to change my registration after the deadline?","label":"ask_registration"}
+{"text":"How do I find open sections of a required course?","label":"ask_registration"}
+{"text":"How much is tuition per credit hour?","label":"ask_tuition"}
+{"text":"When is the tuition payment deadline?","label":"ask_tuition"}
+{"text":"Are there payment plans available for tuition?","label":"ask_tuition"}
+{"text":"How do I pay my tuition bill online?","label":"ask_tuition"}
+{"text":"What happens if I miss the tuition payment deadline?","label":"ask_tuition"}
+{"text":"Is there a fee for paying tuition with a credit card?","label":"ask_tuition"}
+{"text":"How do I apply for a tuition waiver?","label":"ask_tuition"}
+{"text":"Can I defer my tuition payment?","label":"ask_tuition"}
+{"text":"What is the cost of tuition for out-of-state students?","label":"ask_tuition"}
+{"text":"Are there any tuition discounts for employees?","label":"ask_tuition"}
+{"text":"How do financial aid disbursements affect my tuition balance?","label":"ask_tuition"}
+{"text":"Where can I view my current tuition balance?","label":"ask_tuition"}
+{"text":"Is room and board included in the tuition costs?","label":"ask_tuition"}
+{"text":"What fees are included in my tuition bill?","label":"ask_tuition"}
+{"text":"How do I set up a monthly payment plan for tuition?","label":"ask_tuition"}
+{"text":"Does tuition increase each year?","label":"ask_tuition"}
+{"text":"Can I get a refund if I withdraw from a course?","label":"ask_tuition"}
+{"text":"How is in-state tuition eligibility determined?","label":"ask_tuition"}
+{"text":"What is the total cost of attendance for this year?","label":"ask_tuition"}
+{"text":"Are there any scholarships that cover full tuition?","label":"ask_tuition"}
+{"text":"How do I check if my scholarship has been applied to my account?","label":"ask_tuition"}
+{"text":"What is the late payment penalty for tuition?","label":"ask_tuition"}
+{"text":"Do graduate students pay the same tuition rate as undergraduates?","label":"ask_tuition"}
+{"text":"How do I request a tuition receipt for tax purposes?","label":"ask_tuition"}
+{"text":"Can my employer pay my tuition directly to the university?","label":"ask_tuition"}
+{"text":"How do I dispute a charge on my tuition bill?","label":"ask_tuition"}
+{"text":"What is the tuition rate for online courses?","label":"ask_tuition"}
+{"text":"How do I find out if I qualify for in-state tuition?","label":"ask_tuition"}
+{"text":"Is there a tuition cap for students taking more than a certain number of credits?","label":"ask_tuition"}
+{"text":"What is the refund policy if I withdraw before the semester ends?","label":"ask_tuition"}
+{"text":"When is the deadline to submit my application?","label":"ask_deadline"}
+{"text":"What is the last day to withdraw from a course?","label":"ask_deadline"}
+{"text":"When is the final project due for this semester?","label":"ask_deadline"}
+{"text":"What are the important academic deadlines for this term?","label":"ask_deadline"}
+{"text":"When must I complete my thesis proposal?","label":"ask_deadline"}
+{"text":"What is the graduation application deadline?","label":"ask_deadline"}
+{"text":"When is the last day to apply for financial aid?","label":"ask_deadline"}
+{"text":"What is the deadline for adding or dropping a course?","label":"ask_deadline"}
+{"text":"When do I need to submit my scholarship application?","label":"ask_deadline"}
+{"text":"Is there a deadline for requesting an incomplete grade?","label":"ask_deadline"}
+{"text":"When is the last day to change my major?","label":"ask_deadline"}
+{"text":"What is the deadline for submitting my internship report?","label":"ask_deadline"}
+{"text":"When is the deadline to submit the residence hall application?","label":"ask_deadline"}
+{"text":"What is the deadline for requesting a transcript?","label":"ask_deadline"}
+{"text":"When is the last day to appeal a grade?","label":"ask_deadline"}
+{"text":"What is the deadline to register for graduation?","label":"ask_deadline"}
+{"text":"When must I submit my capstone project?","label":"ask_deadline"}
+{"text":"Is there a deadline to request accommodations from disability services?","label":"ask_deadline"}
+{"text":"What is the last day of classes this semester?","label":"ask_deadline"}
+{"text":"When is the tuition refund deadline?","label":"ask_deadline"}
+{"text":"What is the deadline to declare a minor?","label":"ask_deadline"}
+{"text":"When should I submit my study abroad application?","label":"ask_deadline"}
+{"text":"When is the last day to apply for next year?","label":"ask_deadline"}
+{"text":"What is the deadline for submitting recommendation letters?","label":"ask_deadline"}
+{"text":"When do I need to confirm my enrollment for next semester?","label":"ask_deadline"}
+{"text":"What is the registration deadline for transfer students?","label":"ask_deadline"}
+{"text":"When is the deadline to opt out of the meal plan?","label":"ask_deadline"}
+{"text":"What is the last day to request a pass/fail grading option?","label":"ask_deadline"}
+{"text":"When is the application deadline for graduate programs?","label":"ask_deadline"}
+{"text":"What is the final exam submission deadline?","label":"ask_deadline"}
+{"text":"Where is the registrar's office located?","label":"ask_location"}
+{"text":"How do I get to the financial aid office?","label":"ask_location"}
+{"text":"Where is the main library on campus?","label":"ask_location"}
+{"text":"Which building is the computer science department in?","label":"ask_location"}
+{"text":"Where can I find the student health center?","label":"ask_location"}
+{"text":"Is there a map of the campus available online?","label":"ask_location"}
+{"text":"Where is the cafeteria located?","label":"ask_location"}
+{"text":"Which floor is the advising center on?","label":"ask_location"}
+{"text":"Where can I park near the engineering building?","label":"ask_location"}
+{"text":"Where is the math tutoring center?","label":"ask_location"}
+{"text":"How do I get to the admissions office?","label":"ask_location"}
+{"text":"Is the bookstore on the main campus?","label":"ask_location"}
+{"text":"Where are the graduate student offices?","label":"ask_location"}
+{"text":"Which building are the science labs in?","label":"ask_location"}
+{"text":"Where is the career services office?","label":"ask_location"}
+{"text":"How far is the student housing from the main campus?","label":"ask_location"}
+{"text":"Where can I find quiet study spaces on campus?","label":"ask_location"}
+{"text":"Is there a gym on the north campus?","label":"ask_location"}
+{"text":"Where is room 201 in the science building?","label":"ask_location"}
+{"text":"How do I find the international student office?","label":"ask_location"}
+{"text":"Where can I print documents on campus?","label":"ask_location"}
+{"text":"Which building has the writing center?","label":"ask_location"}
+{"text":"Is there a coffee shop near the library?","label":"ask_location"}
+{"text":"Where can I go for mental health counseling on campus?","label":"ask_location"}
+{"text":"Where is the IT helpdesk located?","label":"ask_location"}
+{"text":"Is there a pharmacy near the student health center?","label":"ask_location"}
+{"text":"Where can I pick up my student ID?","label":"ask_location"}
+{"text":"Which building has the financial services office?","label":"ask_location"}
+{"text":"Where are the computer labs open to all students?","label":"ask_location"}
+{"text":"Where is the graduation ceremony usually held?","label":"ask_location"}
+{"text":"What is the phone number for the registrar's office?","label":"ask_contact"}
+{"text":"How can I contact my academic advisor?","label":"ask_contact"}
+{"text":"What is the email address for student financial aid?","label":"ask_contact"}
+{"text":"Who should I contact about a missing grade?","label":"ask_contact"}
+{"text":"How do I reach the dean of students?","label":"ask_contact"}
+{"text":"What is the best way to contact a professor outside of class?","label":"ask_contact"}
+{"text":"Who do I contact if I have a billing problem?","label":"ask_contact"}
+{"text":"What is the contact information for the IT help desk?","label":"ask_contact"}
+{"text":"How can I get in touch with the housing office?","label":"ask_contact"}
+{"text":"Who should I email about applying for a scholarship?","label":"ask_contact"}
+{"text":"What is the phone number for the student health center?","label":"ask_contact"}
+{"text":"How do I contact the disability services office?","label":"ask_contact"}
+{"text":"Who should I talk to about changing my major?","label":"ask_contact"}
+{"text":"What is the email for the graduate admissions office?","label":"ask_contact"}
+{"text":"How do I contact the career services center?","label":"ask_contact"}
+{"text":"Who is responsible for approving academic petitions?","label":"ask_contact"}
+{"text":"What is the contact number for campus security?","label":"ask_contact"}
+{"text":"How do I reach the international student services office?","label":"ask_contact"}
+{"text":"Who should I contact to appeal a financial aid decision?","label":"ask_contact"}
+{"text":"What is the email for the department of computer science?","label":"ask_contact"}
+{"text":"How can I get in touch with a transfer credit evaluator?","label":"ask_contact"}
+{"text":"Who do I contact if I have a roommate conflict?","label":"ask_contact"}
+{"text":"What is the main phone number for the university?","label":"ask_contact"}
+{"text":"How do I find the contact details for a specific professor?","label":"ask_contact"}
+{"text":"Who should I contact about a lost student ID?","label":"ask_contact"}
+{"text":"What is the email address for the bursar's office?","label":"ask_contact"}
+{"text":"How do I contact the office of academic integrity?","label":"ask_contact"}
+{"text":"Who can I reach for emergency mental health support on campus?","label":"ask_contact"}
+{"text":"What is the contact number for the parking office?","label":"ask_contact"}
+{"text":"How do I submit a complaint to the student affairs office?","label":"ask_contact"}
+{"text":"Can I email someone about my enrollment issue?","label":"ask_contact"}
+{"text":"Is there an email address I can use to contact the university?","label":"ask_contact"}
+{"text":"Can I reach out to the admissions office by email?","label":"ask_contact"}
+{"text":"What email can I use to get in touch with student services?","label":"ask_contact"}
+{"text":"Can I contact the financial aid office through email?","label":"ask_contact"}
+{"text":"Is email the best way to reach my professor?","label":"ask_contact"}
+{"text":"How do I email the registrar directly?","label":"ask_contact"}
+{"text":"Can I send a message to the advising office online?","label":"ask_contact"}
+{"text":"How is my GPA calculated?","label":"ask_gpa"}
+{"text":"What GPA do I need to maintain to keep my scholarship?","label":"ask_gpa"}
+{"text":"How do I check my current GPA on the student portal?","label":"ask_gpa"}
+{"text":"Will my GPA improve if I retake a course?","label":"ask_gpa"}
+{"text":"What is the minimum GPA required to graduate?","label":"ask_gpa"}
+{"text":"How does a failing grade affect my GPA?","label":"ask_gpa"}
+{"text":"Can I calculate my GPA before final grades are posted?","label":"ask_gpa"}
+{"text":"What is the difference between cumulative and semester GPA?","label":"ask_gpa"}
+{"text":"Is a 3.0 GPA considered good for graduate school applications?","label":"ask_gpa"}
+{"text":"How does an incomplete grade impact my GPA?","label":"ask_gpa"}
+{"text":"What GPA is required to be on the dean's list?","label":"ask_gpa"}
+{"text":"How many credits do I need to raise my GPA significantly?","label":"ask_gpa"}
+{"text":"Does a pass/fail course count toward my GPA?","label":"ask_gpa"}
+{"text":"How do transfer credits affect my GPA here?","label":"ask_gpa"}
+{"text":"What is the academic probation GPA threshold?","label":"ask_gpa"}
+{"text":"How do I request a GPA verification letter?","label":"ask_gpa"}
+{"text":"Can I get an unofficial GPA report from the registrar?","label":"ask_gpa"}
+{"text":"How do graduate courses affect my undergraduate GPA?","label":"ask_gpa"}
+{"text":"Will a W on my transcript affect my GPA?","label":"ask_gpa"}
+{"text":"How do I improve a low GPA before graduation?","label":"ask_gpa"}
+{"text":"Is there a GPA requirement to join an honors program?","label":"ask_gpa"}
+{"text":"What happens to my GPA if I take a course at another school?","label":"ask_gpa"}
+{"text":"How is GPA weighted across different types of courses?","label":"ask_gpa"}
+{"text":"What GPA do I need for academic good standing?","label":"ask_gpa"}
+{"text":"Can I appeal a grade to protect my GPA?","label":"ask_gpa"}
+{"text":"How do I know what letter grade corresponds to what GPA points?","label":"ask_gpa"}
+{"text":"Is my major GPA calculated separately from my overall GPA?","label":"ask_gpa"}
+{"text":"How does a repeated course affect my GPA calculation?","label":"ask_gpa"}
+{"text":"What is the maximum possible GPA at this university?","label":"ask_gpa"}
+{"text":"How do I check my grades for the current semester?","label":"ask_gpa"}
+{"text":"What courses are required for a computer science degree?","label":"ask_courses"}
+{"text":"How do I find out which electives are available for my major?","label":"ask_courses"}
+{"text":"What are the prerequisites for taking organic chemistry?","label":"ask_courses"}
+{"text":"Can I take a course without meeting the prerequisites?","label":"ask_courses"}
+{"text":"Is there a course catalog available online?","label":"ask_courses"}
+{"text":"How many courses should I take per semester as a freshman?","label":"ask_courses"}
+{"text":"What courses count toward my general education requirements?","label":"ask_courses"}
+{"text":"Are there any online courses available in the business department?","label":"ask_courses"}
+{"text":"Can I take a graduate-level course as an undergrad?","label":"ask_courses"}
+{"text":"What courses are offered in the summer session?","label":"ask_courses"}
+{"text":"Is data structures a required course for computer science majors?","label":"ask_courses"}
+{"text":"How do I find out if a course is being offered next semester?","label":"ask_courses"}
+{"text":"What courses can I take to fulfill my science requirement?","label":"ask_courses"}
+{"text":"Can I waive a required course based on prior experience?","label":"ask_courses"}
+{"text":"How do I know which courses transfer from my previous school?","label":"ask_courses"}
+{"text":"What is the difference between a 3000 and 4000 level course?","label":"ask_courses"}
+{"text":"Are there any interdisciplinary courses available?","label":"ask_courses"}
+{"text":"How do I choose courses that align with my career goals?","label":"ask_courses"}
+{"text":"What math courses are required for an engineering degree?","label":"ask_courses"}
+{"text":"Can I take an extra course beyond my required curriculum?","label":"ask_courses"}
+{"text":"How do I find the course description for a specific class?","label":"ask_courses"}
+{"text":"Is there a language requirement for graduation?","label":"ask_courses"}
+{"text":"What courses are available for international students?","label":"ask_courses"}
+{"text":"Are all required courses offered every semester?","label":"ask_courses"}
+{"text":"How do I find a course with available seats?","label":"ask_courses"}
+{"text":"What courses are popular among business majors?","label":"ask_courses"}
+{"text":"Can I design my own course through an independent study option?","label":"ask_courses"}
+{"text":"What advanced courses are available in the biology department?","label":"ask_courses"}
+{"text":"How do I know if a course will be offered again?","label":"ask_courses"}
+{"text":"Are there any courses that count as both a major and minor requirement?","label":"ask_courses"}
+{"text":"Hello, I need some help.","label":"greeting"}
+{"text":"Hi there, can you assist me?","label":"greeting"}
+{"text":"Good morning, I have a question.","label":"greeting"}
+{"text":"Hey, I am a new student and need some guidance.","label":"greeting"}
+{"text":"Hi, I would like to get some information.","label":"greeting"}
+{"text":"Hello, is anyone available to help me?","label":"greeting"}
+{"text":"Good afternoon, I need assistance with my enrollment.","label":"greeting"}
+{"text":"Hey there, I'm looking for some help.","label":"greeting"}
+{"text":"Hi, can you help me with a university question?","label":"greeting"}
+{"text":"Hello, I'm a freshman and have a few questions.","label":"greeting"}
+{"text":"Good evening, I need to ask about my courses.","label":"greeting"}
+{"text":"Hey, I just started and need some advice.","label":"greeting"}
+{"text":"Hi, I would like to speak with someone about my studies.","label":"greeting"}
+{"text":"Hello, can you point me in the right direction?","label":"greeting"}
+{"text":"Good morning, I need help with my schedule.","label":"greeting"}
+{"text":"Hi there, I'm looking for information about the university.","label":"greeting"}
+{"text":"Hey, can someone help me please?","label":"greeting"}
+{"text":"Hello, I'm reaching out for some student support.","label":"greeting"}
+{"text":"Hi, could you help me with a quick question?","label":"greeting"}
+{"text":"Good day, I need assistance with registration.","label":"greeting"}
+{"text":"Hello there, I am new here and need some help.","label":"greeting"}
+{"text":"Hi, I was wondering if you could help me.","label":"greeting"}
+{"text":"Hey, do you have a moment to answer some questions?","label":"greeting"}
+{"text":"Hello, I need some guidance with my academic plan.","label":"greeting"}
+{"text":"Good morning, thanks for being here to help.","label":"greeting"}
+{"text":"Hello, I'm trying to figure out how things work here.","label":"greeting"}
+{"text":"Hi there, I just enrolled and need some direction.","label":"greeting"}
+{"text":"Good afternoon, I hope you can assist me today.","label":"greeting"}
+{"text":"Hey, nice to meet you, can I ask you something?","label":"greeting"}
+{"text":"Hi, happy to connect, I have a few questions.","label":"greeting"}
+{"text":"Thank you, that was very helpful. Goodbye.","label":"goodbye"}
+{"text":"Thanks for your assistance. Have a great day.","label":"goodbye"}
+{"text":"That answers my question. Take care.","label":"goodbye"}
+{"text":"I appreciate your help. See you later.","label":"goodbye"}
+{"text":"Thanks, I got what I needed. Goodbye.","label":"goodbye"}
+{"text":"Have a good day, thanks for the information.","label":"goodbye"}
+{"text":"I'm all set now. Thanks and bye.","label":"goodbye"}
+{"text":"Thanks so much. I will follow up if I need more help.","label":"goodbye"}
+{"text":"That is everything I needed. Thank you.","label":"goodbye"}
+{"text":"Goodbye, thank you for your time.","label":"goodbye"}
+{"text":"I think I understand now. Thanks, bye.","label":"goodbye"}
+{"text":"Appreciate the help. Talk to you later.","label":"goodbye"}
+{"text":"I will get back to you if I have more questions. Bye.","label":"goodbye"}
+{"text":"Thanks for answering my questions. Have a nice day.","label":"goodbye"}
+{"text":"All good now. Thanks so much.","label":"goodbye"}
+{"text":"That is all I needed. Goodbye and thank you.","label":"goodbye"}
+{"text":"Take care, I appreciate your time.","label":"goodbye"}
+{"text":"I am satisfied with the answer. Goodbye.","label":"goodbye"}
+{"text":"Thanks, I'll look into that. Bye for now.","label":"goodbye"}
+{"text":"I got it now. Thank you and have a great day.","label":"goodbye"}
+{"text":"OK, I think I can figure it out now. Thanks.","label":"goodbye"}
+{"text":"Goodbye, you were very helpful.","label":"goodbye"}
+{"text":"Alright, I think that covers everything. Thanks.","label":"goodbye"}
+{"text":"I appreciate the information. Have a wonderful day.","label":"goodbye"}
+{"text":"That is all I had to ask. Thank you, goodbye.","label":"goodbye"}
+{"text":"Great, thank you so much. I'll be in touch.","label":"goodbye"}
+{"text":"Thanks for your help. I'm done for now.","label":"goodbye"}
+{"text":"I'll take it from here. Thank you, bye.","label":"goodbye"}
+{"text":"That helps a lot. See you next time.","label":"goodbye"}
+{"text":"Thanks, I'm good now. Take care.","label":"goodbye"}
+{"text":"How do I apply for on-campus housing?","label":"ask_accommodation"}
+{"text":"What are the options for student housing near campus?","label":"ask_accommodation"}
+{"text":"Is there guaranteed housing for first-year students?","label":"ask_accommodation"}
+{"text":"How much does a dorm room cost per semester?","label":"ask_accommodation"}
+{"text":"When is the deadline to apply for university housing?","label":"ask_accommodation"}
+{"text":"Can I choose my roommate in the residence halls?","label":"ask_accommodation"}
+{"text":"Are there single rooms available in the dormitories?","label":"ask_accommodation"}
+{"text":"What is the process to request a room change?","label":"ask_accommodation"}
+{"text":"Is on-campus housing available for graduate students?","label":"ask_accommodation"}
+{"text":"What amenities are included in the student dormitories?","label":"ask_accommodation"}
+{"text":"How do I appeal a housing assignment I was given?","label":"ask_accommodation"}
+{"text":"Are there quiet floors or wellness floors in the residence halls?","label":"ask_accommodation"}
+{"text":"What is the policy on guests staying in my dorm room?","label":"ask_accommodation"}
+{"text":"Can international students apply for on-campus housing?","label":"ask_accommodation"}
+{"text":"How early should I apply to secure a spot in student housing?","label":"ask_accommodation"}
+{"text":"Is there a meal plan requirement if I live in the dorms?","label":"ask_accommodation"}
+{"text":"What happens if I need to cancel my housing contract?","label":"ask_accommodation"}
+{"text":"Are there off-campus housing resources the university recommends?","label":"ask_accommodation"}
+{"text":"How do I report a maintenance issue in my dorm?","label":"ask_accommodation"}
+{"text":"What are the rules about cooking in dormitory rooms?","label":"ask_accommodation"}
+{"text":"Is there summer housing available for students staying on campus?","label":"ask_accommodation"}
+{"text":"How do I find a roommate before the housing assignment?","label":"ask_accommodation"}
+{"text":"What is the housing deposit and when is it due?","label":"ask_accommodation"}
+{"text":"Are pets allowed in student housing?","label":"ask_accommodation"}
+{"text":"Where can I find a list of approved off-campus apartments?","label":"ask_accommodation"}

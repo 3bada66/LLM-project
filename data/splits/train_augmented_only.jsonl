@@ -1,0 +1,54 @@
+{"text":"hi, Will a W on my transcript affect my GPA?","label":"ask_gpa","source":"augmentation_rule"}
+{"text":"How does a failing grade affect my grades?","label":"ask_gpa","source":"augmentation_rule"}
+{"text":"WHAT HAPPENS TO MY GPA IF I TAKE A COURSE AT ANOTHER SCHOOL?","label":"ask_gpa","source":"augmentation_rule"}
+{"text":"How do I improve a low GPAA before graduation?","label":"ask_gpa","source":"augmentation_rule"}
+{"text":"what gpa do i need to maintain to keep my scholarship?","label":"ask_gpa","source":"augmentation_rule"}
+{"text":"What is the deadline to register for graduation? !!!","label":"ask_deadline","source":"augmentation_rule"}
+{"text":"What is the last day to request aa pass\/fail grading option?","label":"ask_deadline","source":"augmentation_rule"}
+{"text":"When should I suubmit my study abroad application?","label":"ask_deadline","source":"augmentation_rule"}
+{"text":"WHAT IS THE DEADLINE FOR SUBMITTING RECOMMENDATION LETTERS?","label":"ask_deadline","source":"augmentation_rule"}
+{"text":"WHAT IS THE DEADLINE FOR REQUESTING A TRANSCRIPT?","label":"ask_deadline","source":"augmentation_rule"}
+{"text":"WHAT TIME DOES THE STUDENT CENTER OPEN IN THE MORNING?","label":"ask_schedule","source":"augmentation_rule"}
+{"text":"is my chemistry class on tuesday or thursday?","label":"ask_schedule","source":"augmentation_rule"}
+{"text":"When does my programming course meet each week? asap","label":"ask_schedule","source":"augmentation_rule"}
+{"text":"How do I access my class schedule online? !!!","label":"ask_schedule","source":"augmentation_rule"}
+{"text":"Is my chemistry class on Tuesday or Thursday? thanks","label":"ask_schedule","source":"augmentation_rule"}
+{"text":"Wheere are the computer labs open to all students?","label":"ask_location","source":"augmentation_rule"}
+{"text":"Where can I go for mental health counseling on campus? !!!","label":"ask_location","source":"augmentation_rule"}
+{"text":"quick question: Where is the cafeteria located?","label":"ask_location","source":"augmentation_rule"}
+{"text":"How far is the student housing from the main campus? thanks","label":"ask_location","source":"augmentation_rule"}
+{"text":"hi, Which building has the writing center?","label":"ask_location","source":"augmentation_rule"}
+{"text":"I need help with course enrollment, who should I contact? please","label":"ask_registration","source":"augmentation_rule"}
+{"text":"How many credits can I register for in one semester? !!!","label":"ask_registration","source":"augmentation_rule"}
+{"text":"HOW DO I GET PERMISSION TO TAKE AN OVERLOAD OF CREDITS?","label":"ask_registration","source":"augmentation_rule"}
+{"text":"IS THERE A FEE TO CHANGE MY REGISTRATION AFTER THE DEADLINE?","label":"ask_registration","source":"augmentation_rule"}
+{"text":"Can I sign up for graduate courses as an undergraduate?","label":"ask_registration","source":"augmentation_rule"}
+{"text":"Have a good day, thanks for the information. thank you","label":"goodbye","source":"augmentation_rule"}
+{"text":"excuse me, Appreciate the help. Talk to you later.","label":"goodbye","source":"augmentation_rule"}
+{"text":"I appreciate your help. Seee you later.","label":"goodbye","source":"augmentation_rule"}
+{"text":"excuse me, Take care, I appreciate your time.","label":"goodbye","source":"augmentation_rule"}
+{"text":"OK, I thiink I can figure it out now. Thanks.","label":"goodbye","source":"augmentation_rule"}
+{"text":"hi, What courses are available for international students?","label":"ask_courses","source":"augmentation_rule"}
+{"text":"Is theree a course catalog available online?","label":"ask_courses","source":"augmentation_rule"}
+{"text":"quick question: What advanced courses are available in the biology department?","label":"ask_courses","source":"augmentation_rule"}
+{"text":"Is there a course catalog available online? !!!","label":"ask_courses","source":"augmentation_rule"}
+{"text":"is there a course catalog available online?","label":"ask_courses","source":"augmentation_rule"}
+{"text":"Good morning, thanks for being here to help. !!!","label":"greeting","source":"augmentation_rule"}
+{"text":"HELLO, I'M A FRESHMAN AND HAVE A FEW QUESTIONS.","label":"greeting","source":"augmentation_rule"}
+{"text":"Hello, I m a freshman and have a few questions.","label":"greeting","source":"augmentation_rule"}
+{"text":"Hi, can you help me with a university question? thank you","label":"greeting","source":"augmentation_rule"}
+{"text":"excuse me, Hi there, can you assist me?","label":"greeting","source":"augmentation_rule"}
+{"text":"WHAT IS THE LATE PAYMENT PENALTY FOR TUITION?","label":"ask_tuition","source":"augmentation_rule"}
+{"text":"What is the late payment penalty for tuition? !!!","label":"ask_tuition","source":"augmentation_rule"}
+{"text":"quick question: Can I get a refund if I withdraw from a course?","label":"ask_tuition","source":"augmentation_rule"}
+{"text":"HOW DO I DISPUTE A CHARGE ON MY TUITION BILL?","label":"ask_tuition","source":"augmentation_rule"}
+{"text":"Can I get a refund if I withdraw from a course? !!!","label":"ask_tuition","source":"augmentation_rule"}
+{"text":"Are there single rooms available in the dormitories? !!!","label":"ask_accommodation","source":"augmentation_rule"}
+{"text":"is there a meal plan requirement if i live in the dorms?","label":"ask_accommodation","source":"augmentation_rule"}
+{"text":"Is on-campus housing available for graduate students? thank you","label":"ask_accommodation","source":"augmentation_rule"}
+{"text":"what are the rules about cooking in dormitory rooms?","label":"ask_accommodation","source":"augmentation_rule"}
+{"text":"Can international students apply for on-campus residence hall?","label":"ask_accommodation","source":"augmentation_rule"}
+{"text":"how early should i apply to secure a spot in student housing?","label":"ask_accommodation","source":"augmentation_rule"}
+{"text":"What are the rules about cooking in dormitory rooms? thank you","label":"ask_accommodation","source":"augmentation_rule"}
+{"text":"When is the deadline to apply for university housing? asap","label":"ask_accommodation","source":"augmentation_rule"}
+{"text":"How do I apply for oon-campus housing?","label":"ask_accommodation","source":"augmentation_rule"}

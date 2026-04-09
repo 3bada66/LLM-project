@@ -1,0 +1,34 @@
+{"text":"What is the contact number for the parking office?","label":"ask_contact"}
+{"text":"Who should I contact about a missing grade?","label":"ask_contact"}
+{"text":"What is the minimum number of credits to be a full-time student?","label":"ask_registration"}
+{"text":"Can I take an extra course beyond my required curriculum?","label":"ask_courses"}
+{"text":"Is there a tuition cap for students taking more than a certain number of credits?","label":"ask_tuition"}
+{"text":"What GPA is required to be on the dean's list?","label":"ask_gpa"}
+{"text":"Is there a fee for paying tuition with a credit card?","label":"ask_tuition"}
+{"text":"How do I find the course description for a specific class?","label":"ask_courses"}
+{"text":"What is the difference between a 3000 and 4000 level course?","label":"ask_courses"}
+{"text":"When is my biology lab scheduled this week?","label":"ask_schedule"}
+{"text":"Will my GPA improve if I retake a course?","label":"ask_gpa"}
+{"text":"I'm all set now. Thanks and bye.","label":"goodbye"}
+{"text":"When do I need to confirm my enrollment for next semester?","label":"ask_deadline"}
+{"text":"Hi, happy to connect, I have a few questions.","label":"greeting"}
+{"text":"Thank you, that was very helpful. Goodbye.","label":"goodbye"}
+{"text":"How do I register for classes next semester?","label":"ask_registration"}
+{"text":"Hey, do you have a moment to answer some questions?","label":"greeting"}
+{"text":"What are the options for student housing near campus?","label":"ask_accommodation"}
+{"text":"Which floor is the advising center on?","label":"ask_location"}
+{"text":"What is the final exam submission deadline?","label":"ask_deadline"}
+{"text":"What do I need to complete before I can register for next term?","label":"ask_registration"}
+{"text":"Which building are the science labs in?","label":"ask_location"}
+{"text":"What is the process to request a room change?","label":"ask_accommodation"}
+{"text":"When is the next orientation session for new students?","label":"ask_schedule"}
+{"text":"Are there any scholarships that cover full tuition?","label":"ask_tuition"}
+{"text":"I am satisfied with the answer. Goodbye.","label":"goodbye"}
+{"text":"Can I appeal a grade to protect my GPA?","label":"ask_gpa"}
+{"text":"How do I reach the dean of students?","label":"ask_contact"}
+{"text":"When is the last day to change my major?","label":"ask_deadline"}
+{"text":"Can I send a message to the advising office online?","label":"ask_contact"}
+{"text":"Are there any evening classes available for engineering students?","label":"ask_schedule"}
+{"text":"Are there off-campus housing resources the university recommends?","label":"ask_accommodation"}
+{"text":"Hello, is anyone available to help me?","label":"greeting"}
+{"text":"Where can I find the student health center?","label":"ask_location"}

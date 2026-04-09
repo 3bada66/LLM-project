@@ -1,0 +1,81 @@
+{
+  "ask_accommodation": {
+    "precision": 0.925,
+    "recall": 0.8457142857142858,
+    "f1-score": 0.8835820895522388,
+    "support": 175.0
+  },
+  "ask_contact": {
+    "precision": 0.9839357429718876,
+    "recall": 0.914179104477612,
+    "f1-score": 0.9477756286266924,
+    "support": 268.0
+  },
+  "ask_courses": {
+    "precision": 0.9264705882352942,
+    "recall": 0.9,
+    "f1-score": 0.9130434782608695,
+    "support": 210.0
+  },
+  "ask_deadline": {
+    "precision": 0.8537735849056604,
+    "recall": 0.861904761904762,
+    "f1-score": 0.8578199052132701,
+    "support": 210.0
+  },
+  "ask_gpa": {
+    "precision": 0.9461883408071748,
+    "recall": 1.0,
+    "f1-score": 0.9723502304147466,
+    "support": 211.0
+  },
+  "ask_location": {
+    "precision": 0.9656862745098039,
+    "recall": 0.933649289099526,
+    "f1-score": 0.9493975903614458,
+    "support": 211.0
+  },
+  "ask_registration": {
+    "precision": 0.8275862068965517,
+    "recall": 0.9142857142857143,
+    "f1-score": 0.8687782805429864,
+    "support": 210.0
+  },
+  "ask_schedule": {
+    "precision": 0.8625592417061612,
+    "recall": 0.8625592417061612,
+    "f1-score": 0.8625592417061612,
+    "support": 211.0
+  },
+  "ask_tuition": {
+    "precision": 0.9626168224299065,
+    "recall": 0.9809523809523809,
+    "f1-score": 0.9716981132075472,
+    "support": 210.0
+  },
+  "goodbye": {
+    "precision": 0.963302752293578,
+    "recall": 0.9722222222222222,
+    "f1-score": 0.967741935483871,
+    "support": 216.0
+  },
+  "greeting": {
+    "precision": 0.9727272727272728,
+    "recall": 0.9953488372093023,
+    "f1-score": 0.9839080459770115,
+    "support": 215.0
+  },
+  "accuracy": 0.9267149552620366,
+  "macro avg": {
+    "precision": 0.9263497115893901,
+    "recall": 0.9255287125065425,
+    "f1-score": 0.9253322308497126,
+    "support": 2347.0
+  },
+  "weighted avg": {
+    "precision": 0.927984232466247,
+    "recall": 0.9267149552620366,
+    "f1-score": 0.9267462145266838,
+    "support": 2347.0
+  }
+}

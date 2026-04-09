@@ -1,0 +1,19 @@
+{
+  "model": "bert_robustness",
+  "timestamp": "20260408-182552",
+  "run_id": "7f4ebada",
+  "split": {
+    "strategy": "robustness_perturbed",
+    "dataset": "C:\\Users\\obada\\Desktop\\Intent-Detection-for-Travel-Chatbots-main\\data\\intent-detection-test-perturbed.jsonl",
+    "test_count": 2347,
+    "split_source": "perturbed_test_set",
+    "run_id": "7f4ebada"
+  },
+  "metrics": {
+    "accuracy": 0.9786962079250107,
+    "macro_f1": 0.9780546846287471,
+    "weighted_f1": 0.9786122096696409,
+    "macro_precision": 0.9787603970160287,
+    "macro_recall": 0.9778333125069465
+  }
+}

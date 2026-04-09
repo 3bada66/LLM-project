@@ -1,0 +1,232 @@
+{"text":"How do I check my grades for the current semester?","label":"ask_gpa"}
+{"text":"Is there a deadline for requesting an incomplete grade?","label":"ask_deadline"}
+{"text":"Is there a deadline to request accommodations from disability services?","label":"ask_deadline"}
+{"text":"What is the schedule for final exams this term?","label":"ask_schedule"}
+{"text":"What is the maximum possible GPA at this university?","label":"ask_gpa"}
+{"text":"Where is room 201 in the science building?","label":"ask_location"}
+{"text":"Can I take classes at another university and transfer the credits?","label":"ask_registration"}
+{"text":"How do I get to the admissions office?","label":"ask_location"}
+{"text":"What is the deadline to register for graduation?","label":"ask_deadline"}
+{"text":"Are there single rooms available in the dormitories?","label":"ask_accommodation"}
+{"text":"How much does a dorm room cost per semester?","label":"ask_accommodation"}
+{"text":"I think I understand now. Thanks, bye.","label":"goodbye"}
+{"text":"Can I get a copy of the academic calendar for this year?","label":"ask_schedule"}
+{"text":"What are the important academic deadlines for this term?","label":"ask_deadline"}
+{"text":"Who should I contact about a lost student ID?","label":"ask_contact"}
+{"text":"Can you tell me the schedule for the fall semester?","label":"ask_schedule"}
+{"text":"How far is the student housing from the main campus?","label":"ask_location"}
+{"text":"How do I find the contact details for a specific professor?","label":"ask_contact"}
+{"text":"Are there any online courses available in the business department?","label":"ask_courses"}
+{"text":"Where are the computer labs open to all students?","label":"ask_location"}
+{"text":"How do I get to the financial aid office?","label":"ask_location"}
+{"text":"What is the difference between cumulative and semester GPA?","label":"ask_gpa"}
+{"text":"Hello, I'm trying to figure out how things work here.","label":"greeting"}
+{"text":"Hi there, I just enrolled and need some direction.","label":"greeting"}
+{"text":"What is the last day to withdraw from a course?","label":"ask_deadline"}
+{"text":"What courses are required for a computer science degree?","label":"ask_courses"}
+{"text":"OK, I think I can figure it out now. Thanks.","label":"goodbye"}
+{"text":"I appreciate your help. See you later.","label":"goodbye"}
+{"text":"What is the academic probation GPA threshold?","label":"ask_gpa"}
+{"text":"What is the refund policy if I withdraw before the semester ends?","label":"ask_tuition"}
+{"text":"How do I request a tuition receipt for tax purposes?","label":"ask_tuition"}
+{"text":"Hi, I would like to get some information.","label":"greeting"}
+{"text":"How does a repeated course affect my GPA calculation?","label":"ask_gpa"}
+{"text":"Is room and board included in the tuition costs?","label":"ask_tuition"}
+{"text":"How early should I apply to secure a spot in student housing?","label":"ask_accommodation"}
+{"text":"What is the email for the department of computer science?","label":"ask_contact"}
+{"text":"That helps a lot. See you next time.","label":"goodbye"}
+{"text":"When is the last day to appeal a grade?","label":"ask_deadline"}
+{"text":"Have a good day, thanks for the information.","label":"goodbye"}
+{"text":"Are all required courses offered every semester?","label":"ask_courses"}
+{"text":"How do financial aid disbursements affect my tuition balance?","label":"ask_tuition"}
+{"text":"What GPA do I need to maintain to keep my scholarship?","label":"ask_gpa"}
+{"text":"Is there a GPA requirement to join an honors program?","label":"ask_gpa"}
+{"text":"What fees are included in my tuition bill?","label":"ask_tuition"}
+{"text":"How do I email the registrar directly?","label":"ask_contact"}
+{"text":"What is the graduation application deadline?","label":"ask_deadline"}
+{"text":"Where can I find a list of approved off-campus apartments?","label":"ask_accommodation"}
+{"text":"What are the rules about cooking in dormitory rooms?","label":"ask_accommodation"}
+{"text":"Where is the graduation ceremony usually held?","label":"ask_location"}
+{"text":"Is email the best way to reach my professor?","label":"ask_contact"}
+{"text":"When is the tuition refund deadline?","label":"ask_deadline"}
+{"text":"How do I dispute a charge on my tuition bill?","label":"ask_tuition"}
+{"text":"How do I swap one course for another during the add\/drop period?","label":"ask_registration"}
+{"text":"How do I access my class schedule online?","label":"ask_schedule"}
+{"text":"Thanks for your assistance. Have a great day.","label":"goodbye"}
+{"text":"What math courses are required for an engineering degree?","label":"ask_courses"}
+{"text":"Is my chemistry class on Tuesday or Thursday?","label":"ask_schedule"}
+{"text":"Is there an email address I can use to contact the university?","label":"ask_contact"}
+{"text":"Goodbye, thank you for your time.","label":"goodbye"}
+{"text":"What is the registration deadline for transfer students?","label":"ask_deadline"}
+{"text":"What is the deadline for submitting my internship report?","label":"ask_deadline"}
+{"text":"Thanks, I'll look into that. Bye for now.","label":"goodbye"}
+{"text":"Are there payment plans available for tuition?","label":"ask_tuition"}
+{"text":"How do I request a GPA verification letter?","label":"ask_gpa"}
+{"text":"What is the deadline for submitting recommendation letters?","label":"ask_deadline"}
+{"text":"What is the main phone number for the university?","label":"ask_contact"}
+{"text":"How do I know which courses transfer from my previous school?","label":"ask_courses"}
+{"text":"Is there a course catalog available online?","label":"ask_courses"}
+{"text":"When are office hours for the registrar?","label":"ask_schedule"}
+{"text":"What is the tuition rate for online courses?","label":"ask_tuition"}
+{"text":"Can international students apply for on-campus housing?","label":"ask_accommodation"}
+{"text":"Great, thank you so much. I'll be in touch.","label":"goodbye"}
+{"text":"Can I take a graduate-level course as an undergrad?","label":"ask_courses"}
+{"text":"How do I improve a low GPA before graduation?","label":"ask_gpa"}
+{"text":"Where is the registrar's office located?","label":"ask_location"}
+{"text":"How do I register for internship credit?","label":"ask_registration"}
+{"text":"How many credits do I need to raise my GPA significantly?","label":"ask_gpa"}
+{"text":"When is the last day to apply for financial aid?","label":"ask_deadline"}
+{"text":"What happens if I miss the tuition payment deadline?","label":"ask_tuition"}
+{"text":"Is there a language requirement for graduation?","label":"ask_courses"}
+{"text":"Are there weekend classes offered for part-time students?","label":"ask_schedule"}
+{"text":"When do I need to submit my scholarship application?","label":"ask_deadline"}
+{"text":"Hello, I'm a freshman and have a few questions.","label":"greeting"}
+{"text":"When is the tuition payment deadline?","label":"ask_tuition"}
+{"text":"What are the prerequisites for taking organic chemistry?","label":"ask_courses"}
+{"text":"How do graduate courses affect my undergraduate GPA?","label":"ask_gpa"}
+{"text":"Are there any tuition discounts for employees?","label":"ask_tuition"}
+{"text":"What is the total cost of attendance for this year?","label":"ask_tuition"}
+{"text":"Can I get a refund if I withdraw from a course?","label":"ask_tuition"}
+{"text":"Can I add a class after the semester has already started?","label":"ask_registration"}
+{"text":"Are there any interdisciplinary courses available?","label":"ask_courses"}
+{"text":"Thanks for answering my questions. Have a nice day.","label":"goodbye"}
+{"text":"Hi, I was wondering if you could help me.","label":"greeting"}
+{"text":"When should I submit my study abroad application?","label":"ask_deadline"}
+{"text":"Is a 3.0 GPA considered good for graduate school applications?","label":"ask_gpa"}
+{"text":"Can I choose my roommate in the residence halls?","label":"ask_accommodation"}
+{"text":"Can I get an unofficial GPA report from the registrar?","label":"ask_gpa"}
+{"text":"When is the deadline to submit the residence hall application?","label":"ask_deadline"}
+{"text":"What is the policy on guests staying in my dorm room?","label":"ask_accommodation"}
+{"text":"How do I apply for on-campus housing?","label":"ask_accommodation"}
+{"text":"What time does my calculus class start on Monday?","label":"ask_schedule"}
+{"text":"What is the last day to request a pass\/fail grading option?","label":"ask_deadline"}
+{"text":"How do I contact the disability services office?","label":"ask_contact"}
+{"text":"What courses count toward my general education requirements?","label":"ask_courses"}
+{"text":"What is the contact information for the IT help desk?","label":"ask_contact"}
+{"text":"Can I design my own course through an independent study option?","label":"ask_courses"}
+{"text":"Is there guaranteed housing for first-year students?","label":"ask_accommodation"}
+{"text":"Good afternoon, I hope you can assist me today.","label":"greeting"}
+{"text":"What happens if I need to cancel my housing contract?","label":"ask_accommodation"}
+{"text":"How do I drop a course without a penalty?","label":"ask_registration"}
+{"text":"Can I register for graduate courses as an undergraduate?","label":"ask_registration"}
+{"text":"What courses are available for international students?","label":"ask_courses"}
+{"text":"How do I change my major after enrolling?","label":"ask_registration"}
+{"text":"Can I email someone about my enrollment issue?","label":"ask_contact"}
+{"text":"What is the phone number for the registrar's office?","label":"ask_contact"}
+{"text":"That is all I had to ask. Thank you, goodbye.","label":"goodbye"}
+{"text":"Can I contact the financial aid office through email?","label":"ask_contact"}
+{"text":"How many hours per week is a three-credit course?","label":"ask_schedule"}
+{"text":"How do I find the international student office?","label":"ask_location"}
+{"text":"Can I reach out to the admissions office by email?","label":"ask_contact"}
+{"text":"Hey, nice to meet you, can I ask you something?","label":"greeting"}
+{"text":"Can my employer pay my tuition directly to the university?","label":"ask_tuition"}
+{"text":"I forgot to register for a required class, what should I do?","label":"ask_registration"}
+{"text":"What time does the student center open in the morning?","label":"ask_schedule"}
+{"text":"Good morning, I have a question.","label":"greeting"}
+{"text":"Hi, could you help me with a quick question?","label":"greeting"}
+{"text":"Is my major GPA calculated separately from my overall GPA?","label":"ask_gpa"}
+{"text":"I will get back to you if I have more questions. Bye.","label":"goodbye"}
+{"text":"Which building has the writing center?","label":"ask_location"}
+{"text":"Can I calculate my GPA before final grades are posted?","label":"ask_gpa"}
+{"text":"What is the email address for the bursar's office?","label":"ask_contact"}
+{"text":"Which building is the computer science department in?","label":"ask_location"}
+{"text":"How do I pay my tuition bill online?","label":"ask_tuition"}
+{"text":"Thanks, I got what I needed. Goodbye.","label":"goodbye"}
+{"text":"What happens if I miss the registration window?","label":"ask_registration"}
+{"text":"What advanced courses are available in the biology department?","label":"ask_courses"}
+{"text":"Thanks, I'm good now. Take care.","label":"goodbye"}
+{"text":"Who should I email about applying for a scholarship?","label":"ask_contact"}
+{"text":"What is the best way to contact a professor outside of class?","label":"ask_contact"}
+{"text":"Where can I view my current tuition balance?","label":"ask_tuition"}
+{"text":"When is the last day to apply for next year?","label":"ask_deadline"}
+{"text":"Good evening, I need to ask about my courses.","label":"greeting"}
+{"text":"When does the first week of classes begin?","label":"ask_schedule"}
+{"text":"Does a pass\/fail course count toward my GPA?","label":"ask_gpa"}
+{"text":"Take care, I appreciate your time.","label":"goodbye"}
+{"text":"Hi, I would like to speak with someone about my studies.","label":"greeting"}
+{"text":"How do I submit a complaint to the student affairs office?","label":"ask_contact"}
+{"text":"Hi, can you help me with a university question?","label":"greeting"}
+{"text":"Where is the math tutoring center?","label":"ask_location"}
+{"text":"All good now. Thanks so much.","label":"goodbye"}
+{"text":"Is on-campus housing available for graduate students?","label":"ask_accommodation"}
+{"text":"Is there a gym on the north campus?","label":"ask_location"}
+{"text":"What courses can I take to fulfill my science requirement?","label":"ask_courses"}
+{"text":"When is the deadline to apply for university housing?","label":"ask_accommodation"}
+{"text":"How many courses should I take per semester as a freshman?","label":"ask_courses"}
+{"text":"Who should I talk to about changing my major?","label":"ask_contact"}
+{"text":"Is there a meal plan requirement if I live in the dorms?","label":"ask_accommodation"}
+{"text":"Hey there, I'm looking for some help.","label":"greeting"}
+{"text":"Does tuition increase each year?","label":"ask_tuition"}
+{"text":"Are there any courses that count as both a major and minor requirement?","label":"ask_courses"}
+{"text":"Where can I park near the engineering building?","label":"ask_location"}
+{"text":"How can I contact my academic advisor?","label":"ask_contact"}
+{"text":"How does a failing grade affect my GPA?","label":"ask_gpa"}
+{"text":"What is the phone number for the student health center?","label":"ask_contact"}
+{"text":"What is the late payment penalty for tuition?","label":"ask_tuition"}
+{"text":"Can you show me the timetable for my major?","label":"ask_schedule"}
+{"text":"Who should I contact to appeal a financial aid decision?","label":"ask_contact"}
+{"text":"What amenities are included in the student dormitories?","label":"ask_accommodation"}
+{"text":"How do I know if a course will be offered again?","label":"ask_courses"}
+{"text":"Where can I find quiet study spaces on campus?","label":"ask_location"}
+{"text":"How do I contact the office of academic integrity?","label":"ask_contact"}
+{"text":"Can I see the weekly schedule for the math department?","label":"ask_schedule"}
+{"text":"Who do I contact if I have a roommate conflict?","label":"ask_contact"}
+{"text":"Is there a coffee shop near the library?","label":"ask_location"}
+{"text":"Where is the cafeteria located?","label":"ask_location"}
+{"text":"How do I check if my scholarship has been applied to my account?","label":"ask_tuition"}
+{"text":"Do graduate students pay the same tuition rate as undergraduates?","label":"ask_tuition"}
+{"text":"Is there a fee to change my registration after the deadline?","label":"ask_registration"}
+{"text":"Is online registration available for all programs?","label":"ask_registration"}
+{"text":"What is the deadline to register for spring classes?","label":"ask_registration"}
+{"text":"That is everything I needed. Thank you.","label":"goodbye"}
+{"text":"Hey, I just started and need some advice.","label":"greeting"}
+{"text":"Hey, I am a new student and need some guidance.","label":"greeting"}
+{"text":"What is the contact number for campus security?","label":"ask_contact"}
+{"text":"How do I find open sections of a required course?","label":"ask_registration"}
+{"text":"What is the email for the graduate admissions office?","label":"ask_contact"}
+{"text":"What is the deadline to declare a minor?","label":"ask_deadline"}
+{"text":"Appreciate the help. Talk to you later.","label":"goodbye"}
+{"text":"When does the spring semester schedule get released?","label":"ask_schedule"}
+{"text":"How do I set up a monthly payment plan for tuition?","label":"ask_tuition"}
+{"text":"When do morning classes typically start on campus?","label":"ask_schedule"}
+{"text":"Hey, can someone help me please?","label":"greeting"}
+{"text":"When must I complete my thesis proposal?","label":"ask_deadline"}
+{"text":"Where is the career services office?","label":"ask_location"}
+{"text":"When does early registration open for seniors?","label":"ask_registration"}
+{"text":"How many credits can I register for in one semester?","label":"ask_registration"}
+{"text":"How does an incomplete grade impact my GPA?","label":"ask_gpa"}
+{"text":"What time is the undergraduate advising session?","label":"ask_schedule"}
+{"text":"Good morning, I need help with my schedule.","label":"greeting"}
+{"text":"Hello, I'm reaching out for some student support.","label":"greeting"}
+{"text":"When is the application deadline for graduate programs?","label":"ask_deadline"}
+{"text":"What GPA do I need for academic good standing?","label":"ask_gpa"}
+{"text":"What is the class schedule for next week?","label":"ask_schedule"}
+{"text":"What are the class hours for the computer science department?","label":"ask_schedule"}
+{"text":"Thanks so much. I will follow up if I need more help.","label":"goodbye"}
+{"text":"Good afternoon, I need assistance with my enrollment.","label":"greeting"}
+{"text":"What is the deadline for requesting a transcript?","label":"ask_deadline"}
+{"text":"Where can I pick up my student ID?","label":"ask_location"}
+{"text":"Good morning, thanks for being here to help.","label":"greeting"}
+{"text":"When does my programming course meet each week?","label":"ask_schedule"}
+{"text":"Where can I go for mental health counseling on campus?","label":"ask_location"}
+{"text":"How do I find a course with available seats?","label":"ask_courses"}
+{"text":"What time does Professor Smith's class begin?","label":"ask_schedule"}
+{"text":"Is there a waitlist for full classes?","label":"ask_registration"}
+{"text":"What documents do I need to enroll as a new student?","label":"ask_registration"}
+{"text":"I'll take it from here. Thank you, bye.","label":"goodbye"}
+{"text":"Hi there, can you assist me?","label":"greeting"}
+{"text":"How do I get a registration pin from my advisor?","label":"ask_registration"}
+{"text":"Will a W on my transcript affect my GPA?","label":"ask_gpa"}
+{"text":"Are there quiet floors or wellness floors in the residence halls?","label":"ask_accommodation"}
+{"text":"What days does my statistics class meet?","label":"ask_schedule"}
+{"text":"How do I reach the international student services office?","label":"ask_contact"}
+{"text":"Alright, I think that covers everything. Thanks.","label":"goodbye"}
+{"text":"Where do I go to sign up for elective courses?","label":"ask_registration"}
+{"text":"Is data structures a required course for computer science majors?","label":"ask_courses"}
+{"text":"I need help with course enrollment, who should I contact?","label":"ask_registration"}
+{"text":"How do I find a roommate before the housing assignment?","label":"ask_accommodation"}
+{"text":"Where is the main library on campus?","label":"ask_location"}
+{"text":"Can I waive a required course based on prior experience?","label":"ask_courses"}
+{"text":"Which building has the financial services office?","label":"ask_location"}
+{"text":"What happens to my GPA if I take a course at another school?","label":"ask_gpa"}
+{"text":"How do I get permission to take an overload of credits?","label":"ask_registration"}

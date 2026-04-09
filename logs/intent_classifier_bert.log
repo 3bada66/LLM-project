@@ -1,0 +1,141 @@
+2026-04-07 19:50:38,360 - INFO - [run_id=8f7a1fb1] Starting training flow for model 'bert'
+2026-04-07 19:51:09,394 - INFO - Epoch 1 - Training loss: 2.1367
+2026-04-07 19:51:41,866 - INFO - Epoch 2 - Training loss: 1.6477
+2026-04-07 19:52:16,458 - INFO - Epoch 3 - Training loss: 1.2655
+2026-04-07 19:52:46,677 - INFO - Epoch 4 - Training loss: 0.9311
+2026-04-07 19:53:17,007 - INFO - Epoch 5 - Training loss: 0.6414
+2026-04-07 19:53:49,546 - INFO - Epoch 6 - Training loss: 0.4735
+2026-04-07 19:54:26,226 - INFO - Epoch 7 - Training loss: 0.3558
+2026-04-07 19:55:16,885 - INFO - Epoch 8 - Training loss: 0.2969
+2026-04-07 19:56:00,565 - INFO - Epoch 9 - Training loss: 0.2650
+2026-04-07 19:56:46,490 - INFO - Epoch 10 - Training loss: 0.2302
+2026-04-07 19:56:47,929 - INFO - Model and LabelEncoder trained and saved successfully.
+2026-04-07 19:56:48,069 - INFO - [run_id=8f7a1fb1] Model trained successfully.
+2026-04-07 19:56:50,883 - INFO - [run_id=8f7a1fb1] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\bert\20260407-195650-8f7a1fb1
+2026-04-07 19:56:50,884 - INFO - [run_id=8f7a1fb1] Holdout metrics - accuracy: 0.9500 | macro_f1: 0.9479 | weighted_f1: 0.9479
+2026-04-07 19:56:50,884 - INFO - [run_id=8f7a1fb1] Training flow completed for model 'bert'
+2026-04-07 20:05:45,638 - INFO - [run_id=c6c18df5] Starting evaluation flow for model 'bert'
+2026-04-07 20:05:45,638 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-07 20:05:46,005 - INFO - Model, tokenizer, and label encoder loaded successfully.
+2026-04-07 20:05:48,186 - INFO - [run_id=c6c18df5] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\bert\20260407-200548-c6c18df5
+2026-04-07 20:05:48,187 - INFO - [run_id=c6c18df5] Holdout metrics - accuracy: 0.9500 | macro_f1: 0.9479 | weighted_f1: 0.9479
+2026-04-07 20:05:48,187 - INFO - [run_id=c6c18df5] Evaluation completed for model 'bert' on holdout split.
+2026-04-07 20:06:43,911 - INFO - [run_id=9f900a66] Starting evaluation flow for model 'bert'
+2026-04-07 20:06:43,911 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-07 20:06:44,081 - INFO - Model, tokenizer, and label encoder loaded successfully.
+2026-04-07 20:06:45,789 - INFO - [run_id=9f900a66] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\bert\20260407-200645-9f900a66
+2026-04-07 20:06:45,789 - INFO - [run_id=9f900a66] Holdout metrics - accuracy: 0.9500 | macro_f1: 0.9479 | weighted_f1: 0.9479
+2026-04-07 20:06:45,789 - INFO - [run_id=9f900a66] Evaluation completed for model 'bert' on holdout split.
+2026-04-07 20:30:52,148 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-07 20:30:52,360 - INFO - Model, tokenizer, and label encoder loaded successfully.
+2026-04-07 20:39:02,470 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-07 20:39:02,676 - INFO - Model, tokenizer, and label encoder loaded successfully.
+2026-04-08 09:46:19,113 - INFO - [run_id=6e3caffe] Starting training flow for model 'bert'
+2026-04-08 09:46:40,122 - INFO - Epoch 1 - Training loss: 2.2001
+2026-04-08 09:47:05,006 - INFO - Epoch 2 - Training loss: 1.8458
+2026-04-08 09:47:32,064 - INFO - Epoch 3 - Training loss: 1.4055
+2026-04-08 09:47:58,387 - INFO - Epoch 4 - Training loss: 1.0740
+2026-04-08 09:48:21,075 - INFO - Epoch 5 - Training loss: 0.7642
+2026-04-08 09:48:44,276 - INFO - Epoch 6 - Training loss: 0.5318
+2026-04-08 09:49:05,748 - INFO - Epoch 7 - Training loss: 0.4173
+2026-04-08 09:49:33,783 - INFO - Epoch 8 - Training loss: 0.3306
+2026-04-08 09:50:02,733 - INFO - Epoch 9 - Training loss: 0.2826
+2026-04-08 09:50:27,396 - INFO - Epoch 10 - Training loss: 0.2783
+2026-04-08 09:50:28,168 - INFO - Model and LabelEncoder trained and saved successfully.
+2026-04-08 09:50:28,228 - INFO - [run_id=6e3caffe] Model trained successfully.
+2026-04-08 09:50:29,519 - INFO - [run_id=6e3caffe] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\bert\20260408-095029-6e3caffe
+2026-04-08 09:50:29,519 - INFO - [run_id=6e3caffe] Holdout metrics - accuracy: 0.9167 | macro_f1: 0.9178 | weighted_f1: 0.9178
+2026-04-08 09:50:29,519 - INFO - [run_id=6e3caffe] Training flow completed for model 'bert'
+2026-04-08 09:51:21,356 - INFO - [run_id=d146a331] Starting evaluation flow for model 'bert'
+2026-04-08 09:51:21,356 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-08 09:51:21,636 - INFO - Model, tokenizer, and label encoder loaded successfully.
+2026-04-08 09:51:22,999 - INFO - [run_id=d146a331] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\bert\20260408-095122-d146a331
+2026-04-08 09:51:22,999 - INFO - [run_id=d146a331] Holdout metrics - accuracy: 0.9167 | macro_f1: 0.9178 | weighted_f1: 0.9178
+2026-04-08 09:51:22,999 - INFO - [run_id=d146a331] Evaluation completed for model 'bert' on holdout split.
+2026-04-08 11:14:53,563 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-08 11:14:53,765 - INFO - Model, tokenizer, and label encoder loaded successfully.
+2026-04-08 11:15:03,604 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-08 11:15:03,752 - INFO - Model, tokenizer, and label encoder loaded successfully.
+2026-04-08 11:15:16,329 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-08 11:15:16,503 - INFO - Model, tokenizer, and label encoder loaded successfully.
+2026-04-08 11:15:32,938 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-08 11:15:33,075 - INFO - Model, tokenizer, and label encoder loaded successfully.
+2026-04-08 13:25:54,034 - INFO - [run_id=da1f17d9] Starting training flow for model 'bert'
+2026-04-08 13:25:54,513 - INFO - Validation split loaded: 33 samples from validation.jsonl
+2026-04-08 13:26:19,998 - INFO - Epoch 1/10 — train_loss: 2.4270 | val_macro_f1: 0.1309
+2026-04-08 13:26:20,101 - INFO -   New best val macro F1: 0.1309 — saving checkpoint
+2026-04-08 13:26:44,213 - INFO - Epoch 2/10 — train_loss: 2.0795 | val_macro_f1: 0.5515
+2026-04-08 13:26:44,346 - INFO -   New best val macro F1: 0.5515 — saving checkpoint
+2026-04-08 13:27:08,457 - INFO - Epoch 3/10 — train_loss: 1.4876 | val_macro_f1: 0.8119
+2026-04-08 13:27:08,576 - INFO -   New best val macro F1: 0.8119 — saving checkpoint
+2026-04-08 13:27:32,209 - INFO - Epoch 4/10 — train_loss: 0.9879 | val_macro_f1: 0.9377
+2026-04-08 13:27:32,286 - INFO -   New best val macro F1: 0.9377 — saving checkpoint
+2026-04-08 13:27:56,857 - INFO - Epoch 5/10 — train_loss: 0.6564 | val_macro_f1: 0.9394
+2026-04-08 13:27:56,940 - INFO -   New best val macro F1: 0.9394 — saving checkpoint
+2026-04-08 13:28:20,944 - INFO - Epoch 6/10 — train_loss: 0.4390 | val_macro_f1: 0.9688
+2026-04-08 13:28:21,022 - INFO -   New best val macro F1: 0.9688 — saving checkpoint
+2026-04-08 13:28:46,202 - INFO - Epoch 7/10 — train_loss: 0.3100 | val_macro_f1: 0.9688
+2026-04-08 13:28:46,203 - INFO -   No improvement (1/2)
+2026-04-08 13:29:14,307 - INFO - Epoch 8/10 — train_loss: 0.2409 | val_macro_f1: 0.9688
+2026-04-08 13:29:14,307 - INFO -   No improvement (2/2)
+2026-04-08 13:29:14,308 - INFO - Early stopping triggered at epoch 8
+2026-04-08 13:29:14,376 - INFO - Restored best model weights (val macro F1: 0.9688)
+2026-04-08 13:29:14,969 - INFO - Model and LabelEncoder trained and saved successfully.
+2026-04-08 13:29:15,029 - INFO - [run_id=da1f17d9] Model trained successfully.
+2026-04-08 13:29:16,678 - INFO - [run_id=da1f17d9] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\bert\20260408-132916-da1f17d9
+2026-04-08 13:29:16,679 - INFO - [run_id=da1f17d9] Holdout metrics - accuracy: 0.9231 | macro_f1: 0.9265 | weighted_f1: 0.9253
+2026-04-08 13:29:16,679 - INFO - [run_id=da1f17d9] Training flow completed for model 'bert'
+2026-04-08 13:30:34,601 - INFO - [run_id=7d406beb] Starting evaluation flow for model 'bert'
+2026-04-08 13:30:34,602 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-08 13:30:34,769 - INFO - Model, tokenizer, and label encoder loaded successfully.
+2026-04-08 13:30:35,870 - INFO - [run_id=7d406beb] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\bert\20260408-133035-7d406beb
+2026-04-08 13:30:35,870 - INFO - [run_id=7d406beb] Holdout metrics - accuracy: 0.9231 | macro_f1: 0.9265 | weighted_f1: 0.9253
+2026-04-08 13:30:35,870 - INFO - [run_id=7d406beb] Evaluation completed for model 'bert' on holdout split.
+2026-04-08 13:31:44,521 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-08 13:31:44,636 - INFO - Model, tokenizer, and label encoder loaded successfully.
+2026-04-08 13:35:28,627 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-08 13:35:28,963 - INFO - Model, tokenizer, and label encoder loaded successfully.
+2026-04-08 18:18:45,498 - INFO - [run_id=ba574b33] Starting training flow for model 'bert'
+2026-04-08 18:18:45,993 - INFO - Validation split loaded: 34 samples from validation.jsonl
+2026-04-08 18:19:19,159 - INFO - Epoch 1/10 — train_loss: 2.3340 | val_macro_f1: 0.4117
+2026-04-08 18:19:19,275 - INFO -   New best val macro F1: 0.4117 — saving checkpoint
+2026-04-08 18:19:53,037 - INFO - Epoch 2/10 — train_loss: 1.8058 | val_macro_f1: 0.6418
+2026-04-08 18:19:53,191 - INFO -   New best val macro F1: 0.6418 — saving checkpoint
+2026-04-08 18:20:27,225 - INFO - Epoch 3/10 — train_loss: 1.2032 | val_macro_f1: 0.8695
+2026-04-08 18:20:27,304 - INFO -   New best val macro F1: 0.8695 — saving checkpoint
+2026-04-08 18:20:59,065 - INFO - Epoch 4/10 — train_loss: 0.6473 | val_macro_f1: 0.9074
+2026-04-08 18:20:59,144 - INFO -   New best val macro F1: 0.9074 — saving checkpoint
+2026-04-08 18:21:29,476 - INFO - Epoch 5/10 — train_loss: 0.3625 | val_macro_f1: 0.9065
+2026-04-08 18:21:29,477 - INFO -   No improvement (1/2)
+2026-04-08 18:21:58,955 - INFO - Epoch 6/10 — train_loss: 0.2367 | val_macro_f1: 0.9097
+2026-04-08 18:21:59,022 - INFO -   New best val macro F1: 0.9097 — saving checkpoint
+2026-04-08 18:22:29,141 - INFO - Epoch 7/10 — train_loss: 0.1735 | val_macro_f1: 0.9377
+2026-04-08 18:22:29,215 - INFO -   New best val macro F1: 0.9377 — saving checkpoint
+2026-04-08 18:22:59,483 - INFO - Epoch 8/10 — train_loss: 0.1354 | val_macro_f1: 0.9377
+2026-04-08 18:22:59,484 - INFO -   No improvement (1/2)
+2026-04-08 18:23:29,629 - INFO - Epoch 9/10 — train_loss: 0.1204 | val_macro_f1: 0.9377
+2026-04-08 18:23:29,629 - INFO -   No improvement (2/2)
+2026-04-08 18:23:29,630 - INFO - Early stopping triggered at epoch 9
+2026-04-08 18:23:29,697 - INFO - Restored best model weights (val macro F1: 0.9377)
+2026-04-08 18:23:30,929 - INFO - Model and LabelEncoder trained and saved successfully.
+2026-04-08 18:23:30,971 - INFO - [run_id=ba574b33] Model trained successfully.
+2026-04-08 18:23:32,386 - INFO - [run_id=ba574b33] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\bert\20260408-182332-ba574b33
+2026-04-08 18:23:32,387 - INFO - [run_id=ba574b33] Holdout metrics - accuracy: 0.9254 | macro_f1: 0.9241 | weighted_f1: 0.9249
+2026-04-08 18:23:32,387 - INFO - [run_id=ba574b33] Training flow completed for model 'bert'
+2026-04-08 18:24:34,120 - INFO - [run_id=4e4aafcc] Starting evaluation flow for model 'bert'
+2026-04-08 18:24:34,120 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-08 18:24:34,278 - INFO - Model, tokenizer, and label encoder loaded successfully.
+2026-04-08 18:24:35,487 - INFO - [run_id=4e4aafcc] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\bert\20260408-182435-4e4aafcc
+2026-04-08 18:24:35,487 - INFO - [run_id=4e4aafcc] Holdout metrics - accuracy: 0.9254 | macro_f1: 0.9241 | weighted_f1: 0.9249
+2026-04-08 18:24:35,487 - INFO - [run_id=4e4aafcc] Evaluation completed for model 'bert' on holdout split.
+2026-04-08 18:24:58,598 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-08 18:24:58,718 - INFO - Model, tokenizer, and label encoder loaded successfully.
+2026-04-08 18:26:20,487 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-08 18:26:20,812 - INFO - Model, tokenizer, and label encoder loaded successfully.
+2026-04-09 17:00:42,140 - ERROR - Model directory or label encoder file not found. Please train the model first.
+2026-04-09 17:03:59,820 - ERROR - Model directory or label encoder file not found. Please train the model first.
+2026-04-09 17:20:00,500 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-09 17:48:01,771 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-09 17:51:33,726 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-09 17:57:41,723 - INFO - Loading saved model, tokenizer, and label encoder...
+2026-04-09 17:57:42,173 - INFO - Model, tokenizer, and label encoder loaded successfully.

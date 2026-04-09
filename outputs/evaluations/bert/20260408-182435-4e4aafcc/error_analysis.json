@@ -1,0 +1,178 @@
+{
+  "per_class_summary": [
+    {
+      "label": "ask_accommodation",
+      "total_samples": 5,
+      "correctly_classified": 4,
+      "misclassified": 1,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889,
+      "most_confused_with": "ask_tuition",
+      "confusion_count": 1,
+      "top_confusions": [
+        {
+          "predicted_as": "ask_tuition",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "label": "ask_contact",
+      "total_samples": 8,
+      "correctly_classified": 7,
+      "misclassified": 1,
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333,
+      "most_confused_with": "ask_registration",
+      "confusion_count": 1,
+      "top_confusions": [
+        {
+          "predicted_as": "ask_registration",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "label": "ask_courses",
+      "total_samples": 6,
+      "correctly_classified": 6,
+      "misclassified": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "most_confused_with": null,
+      "confusion_count": 0,
+      "top_confusions": []
+    },
+    {
+      "label": "ask_deadline",
+      "total_samples": 6,
+      "correctly_classified": 4,
+      "misclassified": 2,
+      "precision": 0.8,
+      "recall": 0.6667,
+      "f1": 0.7273,
+      "most_confused_with": "ask_schedule",
+      "confusion_count": 2,
+      "top_confusions": [
+        {
+          "predicted_as": "ask_schedule",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "label": "ask_gpa",
+      "total_samples": 6,
+      "correctly_classified": 6,
+      "misclassified": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "most_confused_with": null,
+      "confusion_count": 0,
+      "top_confusions": []
+    },
+    {
+      "label": "ask_location",
+      "total_samples": 6,
+      "correctly_classified": 6,
+      "misclassified": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "most_confused_with": null,
+      "confusion_count": 0,
+      "top_confusions": []
+    },
+    {
+      "label": "ask_registration",
+      "total_samples": 6,
+      "correctly_classified": 6,
+      "misclassified": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231,
+      "most_confused_with": null,
+      "confusion_count": 0,
+      "top_confusions": []
+    },
+    {
+      "label": "ask_schedule",
+      "total_samples": 6,
+      "correctly_classified": 5,
+      "misclassified": 1,
+      "precision": 0.7143,
+      "recall": 0.8333,
+      "f1": 0.7692,
+      "most_confused_with": "ask_deadline",
+      "confusion_count": 1,
+      "top_confusions": [
+        {
+          "predicted_as": "ask_deadline",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "label": "ask_tuition",
+      "total_samples": 6,
+      "correctly_classified": 6,
+      "misclassified": 0,
+      "precision": 0.8571,
+      "recall": 1.0,
+      "f1": 0.9231,
+      "most_confused_with": null,
+      "confusion_count": 0,
+      "top_confusions": []
+    },
+    {
+      "label": "goodbye",
+      "total_samples": 6,
+      "correctly_classified": 6,
+      "misclassified": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "most_confused_with": null,
+      "confusion_count": 0,
+      "top_confusions": []
+    },
+    {
+      "label": "greeting",
+      "total_samples": 6,
+      "correctly_classified": 6,
+      "misclassified": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "most_confused_with": null,
+      "confusion_count": 0,
+      "top_confusions": []
+    }
+  ],
+  "top_confused_pairs": [
+    {
+      "true_label": "ask_deadline",
+      "predicted_as": "ask_schedule",
+      "count": 2
+    },
+    {
+      "true_label": "ask_accommodation",
+      "predicted_as": "ask_tuition",
+      "count": 1
+    },
+    {
+      "true_label": "ask_contact",
+      "predicted_as": "ask_registration",
+      "count": 1
+    },
+    {
+      "true_label": "ask_schedule",
+      "predicted_as": "ask_deadline",
+      "count": 1
+    }
+  ]
+}

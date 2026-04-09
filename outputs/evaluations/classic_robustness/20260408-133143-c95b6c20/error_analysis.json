@@ -1,0 +1,311 @@
+{
+  "per_class_summary": [
+    {
+      "label": "ask_accommodation",
+      "total_samples": 175,
+      "correctly_classified": 154,
+      "misclassified": 21,
+      "precision": 0.9112,
+      "recall": 0.88,
+      "f1": 0.8953,
+      "most_confused_with": "ask_registration",
+      "confusion_count": 7,
+      "top_confusions": [
+        {
+          "predicted_as": "ask_registration",
+          "count": 7
+        },
+        {
+          "predicted_as": "ask_deadline",
+          "count": 6
+        },
+        {
+          "predicted_as": "ask_location",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "label": "ask_contact",
+      "total_samples": 212,
+      "correctly_classified": 202,
+      "misclassified": 10,
+      "precision": 0.9266,
+      "recall": 0.9528,
+      "f1": 0.9395,
+      "most_confused_with": "ask_location",
+      "confusion_count": 7,
+      "top_confusions": [
+        {
+          "predicted_as": "ask_location",
+          "count": 7
+        },
+        {
+          "predicted_as": "goodbye",
+          "count": 2
+        },
+        {
+          "predicted_as": "ask_accommodation",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "label": "ask_courses",
+      "total_samples": 210,
+      "correctly_classified": 195,
+      "misclassified": 15,
+      "precision": 0.9286,
+      "recall": 0.9286,
+      "f1": 0.9286,
+      "most_confused_with": "ask_accommodation",
+      "confusion_count": 6,
+      "top_confusions": [
+        {
+          "predicted_as": "ask_accommodation",
+          "count": 6
+        },
+        {
+          "predicted_as": "ask_gpa",
+          "count": 6
+        },
+        {
+          "predicted_as": "ask_schedule",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "label": "ask_deadline",
+      "total_samples": 210,
+      "correctly_classified": 198,
+      "misclassified": 12,
+      "precision": 0.9429,
+      "recall": 0.9429,
+      "f1": 0.9429,
+      "most_confused_with": "ask_schedule",
+      "confusion_count": 5,
+      "top_confusions": [
+        {
+          "predicted_as": "ask_schedule",
+          "count": 5
+        },
+        {
+          "predicted_as": "goodbye",
+          "count": 3
+        },
+        {
+          "predicted_as": "ask_registration",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "label": "ask_gpa",
+      "total_samples": 211,
+      "correctly_classified": 203,
+      "misclassified": 8,
+      "precision": 0.9713,
+      "recall": 0.9621,
+      "f1": 0.9667,
+      "most_confused_with": "ask_courses",
+      "confusion_count": 7,
+      "top_confusions": [
+        {
+          "predicted_as": "ask_courses",
+          "count": 7
+        },
+        {
+          "predicted_as": "goodbye",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "label": "ask_location",
+      "total_samples": 211,
+      "correctly_classified": 206,
+      "misclassified": 5,
+      "precision": 0.9156,
+      "recall": 0.9763,
+      "f1": 0.945,
+      "most_confused_with": "ask_accommodation",
+      "confusion_count": 2,
+      "top_confusions": [
+        {
+          "predicted_as": "ask_accommodation",
+          "count": 2
+        },
+        {
+          "predicted_as": "ask_contact",
+          "count": 2
+        },
+        {
+          "predicted_as": "goodbye",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "label": "ask_registration",
+      "total_samples": 210,
+      "correctly_classified": 175,
+      "misclassified": 35,
+      "precision": 0.8974,
+      "recall": 0.8333,
+      "f1": 0.8642,
+      "most_confused_with": "ask_schedule",
+      "confusion_count": 12,
+      "top_confusions": [
+        {
+          "predicted_as": "ask_schedule",
+          "count": 12
+        },
+        {
+          "predicted_as": "ask_courses",
+          "count": 7
+        },
+        {
+          "predicted_as": "ask_accommodation",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "label": "ask_schedule",
+      "total_samples": 211,
+      "correctly_classified": 187,
+      "misclassified": 24,
+      "precision": 0.9122,
+      "recall": 0.8863,
+      "f1": 0.899,
+      "most_confused_with": "ask_contact",
+      "confusion_count": 7,
+      "top_confusions": [
+        {
+          "predicted_as": "ask_contact",
+          "count": 7
+        },
+        {
+          "predicted_as": "ask_deadline",
+          "count": 6
+        },
+        {
+          "predicted_as": "ask_location",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "label": "ask_tuition",
+      "total_samples": 210,
+      "correctly_classified": 201,
+      "misclassified": 9,
+      "precision": 0.9901,
+      "recall": 0.9571,
+      "f1": 0.9734,
+      "most_confused_with": "ask_registration",
+      "confusion_count": 7,
+      "top_confusions": [
+        {
+          "predicted_as": "ask_registration",
+          "count": 7
+        },
+        {
+          "predicted_as": "ask_courses",
+          "count": 1
+        },
+        {
+          "predicted_as": "goodbye",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "label": "goodbye",
+      "total_samples": 217,
+      "correctly_classified": 211,
+      "misclassified": 6,
+      "precision": 0.9214,
+      "recall": 0.9724,
+      "f1": 0.9462,
+      "most_confused_with": "greeting",
+      "confusion_count": 6,
+      "top_confusions": [
+        {
+          "predicted_as": "greeting",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "label": "greeting",
+      "total_samples": 215,
+      "correctly_classified": 212,
+      "misclassified": 3,
+      "precision": 0.968,
+      "recall": 0.986,
+      "f1": 0.977,
+      "most_confused_with": "goodbye",
+      "confusion_count": 3,
+      "top_confusions": [
+        {
+          "predicted_as": "goodbye",
+          "count": 3
+        }
+      ]
+    }
+  ],
+  "top_confused_pairs": [
+    {
+      "true_label": "ask_registration",
+      "predicted_as": "ask_schedule",
+      "count": 12
+    },
+    {
+      "true_label": "ask_accommodation",
+      "predicted_as": "ask_registration",
+      "count": 7
+    },
+    {
+      "true_label": "ask_contact",
+      "predicted_as": "ask_location",
+      "count": 7
+    },
+    {
+      "true_label": "ask_gpa",
+      "predicted_as": "ask_courses",
+      "count": 7
+    },
+    {
+      "true_label": "ask_registration",
+      "predicted_as": "ask_courses",
+      "count": 7
+    },
+    {
+      "true_label": "ask_schedule",
+      "predicted_as": "ask_contact",
+      "count": 7
+    },
+    {
+      "true_label": "ask_tuition",
+      "predicted_as": "ask_registration",
+      "count": 7
+    },
+    {
+      "true_label": "ask_accommodation",
+      "predicted_as": "ask_deadline",
+      "count": 6
+    },
+    {
+      "true_label": "ask_accommodation",
+      "predicted_as": "ask_location",
+      "count": 6
+    },
+    {
+      "true_label": "ask_courses",
+      "predicted_as": "ask_accommodation",
+      "count": 6
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+2026-04-07 16:04:23,348 - INFO - [run_id=9fb898b6] Preparing dataset splits from C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\intent-detection-train.jsonl
+2026-04-07 16:04:23,383 - INFO - [run_id=9fb898b6] train: rows=210 intents=10 min_class=21 max_class=21
+2026-04-07 16:04:23,385 - INFO - [run_id=9fb898b6] validation: rows=30 intents=10 min_class=3 max_class=3
+2026-04-07 16:04:23,386 - INFO - [run_id=9fb898b6] test: rows=60 intents=10 min_class=6 max_class=6
+2026-04-07 16:04:23,386 - INFO - [run_id=9fb898b6] Saved splits to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\splits
+2026-04-07 19:44:23,275 - INFO - [run_id=ecd83797] Expanding training dataset from C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\splits\train.jsonl
+2026-04-07 19:44:23,285 - INFO - [run_id=ecd83797] Expanded dataset rows=210 (original=210, generated=0)
+2026-04-07 19:44:23,286 - INFO - [run_id=ecd83797] Saved augmented-only dataset to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\splits\train_augmented_only.jsonl
+2026-04-07 19:44:23,286 - INFO - [run_id=ecd83797] Saved expanded training dataset to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\splits\train_expanded.jsonl
+2026-04-07 19:47:18,171 - INFO - [run_id=fba6764e] Starting training flow for model 'classic'
+2026-04-07 19:47:18,176 - INFO - Using 5-fold Stratified CV (min class count: 21)
+2026-04-07 19:47:18,176 - INFO - Training Random Forest...
+2026-04-07 19:47:19,110 - INFO - Random Forest Mean Macro F1-score: 0.7285
+2026-04-07 19:47:19,111 - INFO - Training Logistic Regression...
+2026-04-07 19:47:19,278 - INFO - Logistic Regression Mean Macro F1-score: 0.8153
+2026-04-07 19:47:19,279 - INFO - Training SVM...
+2026-04-07 19:47:19,405 - INFO - SVM Mean Macro F1-score: 0.8335
+2026-04-07 19:47:19,405 - INFO - Training Naive Bayes...
+2026-04-07 19:47:19,449 - INFO - Naive Bayes Mean Macro F1-score: 0.7849
+2026-04-07 19:47:19,449 - INFO - Training Gradient Boosting...
+2026-04-07 19:47:25,952 - INFO - Gradient Boosting Mean Macro F1-score: 0.7456
+2026-04-07 19:47:25,953 - INFO - Training KNN...
+2026-04-07 19:47:25,998 - INFO - KNN Mean Macro F1-score: 0.6757
+2026-04-07 19:47:26,015 - INFO - Best model selected and refit on training split. Mean Macro F1-score: 0.8335
+2026-04-07 19:47:26,028 - INFO - Best model and label encoder saved successfully.
+2026-04-07 19:47:26,028 - INFO - [run_id=fba6764e] Model trained successfully.
+2026-04-07 19:47:26,056 - INFO - [run_id=fba6764e] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\classic\20260407-194726-fba6764e
+2026-04-07 19:47:26,056 - INFO - [run_id=fba6764e] Holdout metrics - accuracy: 0.8167 | macro_f1: 0.8170 | weighted_f1: 0.8170
+2026-04-07 19:47:26,057 - INFO - [run_id=fba6764e] Training flow completed for model 'classic'
+2026-04-07 20:05:17,561 - INFO - [run_id=e6f9950d] Starting evaluation flow for model 'classic'
+2026-04-07 20:05:17,562 - INFO - Loading saved model and label encoder...
+2026-04-07 20:05:17,606 - INFO - Model and label encoder loaded successfully.
+2026-04-07 20:05:17,644 - INFO - [run_id=e6f9950d] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\classic\20260407-200517-e6f9950d
+2026-04-07 20:05:17,644 - INFO - [run_id=e6f9950d] Holdout metrics - accuracy: 0.8167 | macro_f1: 0.8170 | weighted_f1: 0.8170
+2026-04-07 20:05:17,644 - INFO - [run_id=e6f9950d] Evaluation completed for model 'classic' on holdout split.
+2026-04-07 20:13:59,984 - INFO - Loading saved model and label encoder...
+2026-04-07 20:14:00,007 - INFO - Model and label encoder loaded successfully.
+2026-04-07 20:14:24,488 - INFO - Loading saved model and label encoder...
+2026-04-07 20:14:24,496 - INFO - Model and label encoder loaded successfully.
+2026-04-07 20:17:42,360 - INFO - Loading saved model and label encoder...
+2026-04-07 20:17:42,376 - INFO - Model and label encoder loaded successfully.
+2026-04-07 20:17:51,165 - INFO - Loading saved model and label encoder...
+2026-04-07 20:17:51,183 - INFO - Model and label encoder loaded successfully.
+2026-04-07 20:30:49,337 - INFO - Loading saved model and label encoder...
+2026-04-07 20:30:49,346 - INFO - Model and label encoder loaded successfully.
+2026-04-07 20:39:00,103 - INFO - Loading saved model and label encoder...
+2026-04-07 20:39:00,118 - INFO - Model and label encoder loaded successfully.
+2026-04-08 09:44:48,721 - INFO - [run_id=17f75433] Preparing dataset splits from C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\intent-detection-train.jsonl
+2026-04-08 09:44:48,811 - INFO - [run_id=17f75433] train: rows=210 intents=10 min_class=21 max_class=21
+2026-04-08 09:44:48,812 - INFO - [run_id=17f75433] validation: rows=30 intents=10 min_class=3 max_class=3
+2026-04-08 09:44:48,813 - INFO - [run_id=17f75433] test: rows=60 intents=10 min_class=6 max_class=6
+2026-04-08 09:44:48,813 - INFO - [run_id=17f75433] Saved splits to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\splits
+2026-04-08 09:44:59,434 - INFO - [run_id=0230d0f4] Expanding training dataset from C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\splits\train.jsonl
+2026-04-08 09:44:59,441 - INFO - [run_id=0230d0f4] Expanded dataset rows=210 (original=210, generated=0)
+2026-04-08 09:44:59,442 - INFO - [run_id=0230d0f4] Saved augmented-only dataset to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\splits\train_augmented_only.jsonl
+2026-04-08 09:44:59,442 - INFO - [run_id=0230d0f4] Saved expanded training dataset to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\splits\train_expanded.jsonl
+2026-04-08 09:45:50,531 - INFO - [run_id=544047e0] Starting training flow for model 'classic'
+2026-04-08 09:45:50,535 - INFO - Using 5-fold Stratified CV (min class count: 21)
+2026-04-08 09:45:50,536 - INFO - Training Random Forest...
+2026-04-08 09:45:51,229 - INFO - Random Forest Mean Macro F1-score: 0.7285
+2026-04-08 09:45:51,229 - INFO - Training Logistic Regression...
+2026-04-08 09:45:51,303 - INFO - Logistic Regression Mean Macro F1-score: 0.8153
+2026-04-08 09:45:51,303 - INFO - Training SVM...
+2026-04-08 09:45:51,362 - INFO - SVM Mean Macro F1-score: 0.8335
+2026-04-08 09:45:51,363 - INFO - Training Naive Bayes...
+2026-04-08 09:45:51,391 - INFO - Naive Bayes Mean Macro F1-score: 0.7849
+2026-04-08 09:45:51,391 - INFO - Training Gradient Boosting...
+2026-04-08 09:45:56,161 - INFO - Gradient Boosting Mean Macro F1-score: 0.7438
+2026-04-08 09:45:56,162 - INFO - Training KNN...
+2026-04-08 09:45:56,191 - INFO - KNN Mean Macro F1-score: 0.6757
+2026-04-08 09:45:56,201 - INFO - Best model selected and refit on training split. Mean Macro F1-score: 0.8335
+2026-04-08 09:45:56,210 - INFO - Best model and label encoder saved successfully.
+2026-04-08 09:45:56,210 - INFO - [run_id=544047e0] Model trained successfully.
+2026-04-08 09:45:56,227 - INFO - [run_id=544047e0] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\classic\20260408-094556-544047e0
+2026-04-08 09:45:56,227 - INFO - [run_id=544047e0] Holdout metrics - accuracy: 0.8167 | macro_f1: 0.8170 | weighted_f1: 0.8170
+2026-04-08 09:45:56,227 - INFO - [run_id=544047e0] Training flow completed for model 'classic'
+2026-04-08 09:51:05,362 - INFO - [run_id=1de12d8f] Starting evaluation flow for model 'classic'
+2026-04-08 09:51:05,363 - INFO - Loading saved model and label encoder...
+2026-04-08 09:51:05,419 - INFO - Model and label encoder loaded successfully.
+2026-04-08 09:51:05,462 - INFO - [run_id=1de12d8f] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\classic\20260408-095105-1de12d8f
+2026-04-08 09:51:05,463 - INFO - [run_id=1de12d8f] Holdout metrics - accuracy: 0.8167 | macro_f1: 0.8170 | weighted_f1: 0.8170
+2026-04-08 09:51:05,463 - INFO - [run_id=1de12d8f] Evaluation completed for model 'classic' on holdout split.
+2026-04-08 11:14:51,494 - INFO - Loading saved model and label encoder...
+2026-04-08 11:14:51,505 - INFO - Model and label encoder loaded successfully.
+2026-04-08 11:15:02,225 - INFO - Loading saved model and label encoder...
+2026-04-08 11:15:02,232 - INFO - Model and label encoder loaded successfully.
+2026-04-08 11:15:14,879 - INFO - Loading saved model and label encoder...
+2026-04-08 11:15:14,888 - INFO - Model and label encoder loaded successfully.
+2026-04-08 11:15:31,510 - INFO - Loading saved model and label encoder...
+2026-04-08 11:15:31,517 - INFO - Model and label encoder loaded successfully.
+2026-04-08 13:24:54,318 - INFO - [run_id=e3375461] Preparing dataset splits from C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\intent-detection-train.jsonl
+2026-04-08 13:24:54,389 - INFO - [run_id=e3375461] train: rows=227 intents=11 min_class=17 max_class=21
+2026-04-08 13:24:54,390 - INFO - [run_id=e3375461] validation: rows=33 intents=11 min_class=3 max_class=3
+2026-04-08 13:24:54,391 - INFO - [run_id=e3375461] test: rows=65 intents=11 min_class=5 max_class=6
+2026-04-08 13:24:54,392 - INFO - [run_id=e3375461] Saved splits to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\splits
+2026-04-08 13:25:17,444 - INFO - [run_id=01a7bab0] Expanding training dataset from C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\splits\train.jsonl
+2026-04-08 13:25:17,482 - INFO - [run_id=01a7bab0] Leakage check (exact normalized overlap with test): 0
+2026-04-08 13:25:17,483 - INFO - [run_id=01a7bab0] Generated samples by label: {'ask_accommodation': 4}
+2026-04-08 13:25:17,483 - INFO - [run_id=01a7bab0] Expanded dataset rows=231 (original=227, generated=4)
+2026-04-08 13:25:17,483 - INFO - [run_id=01a7bab0] Saved augmented-only dataset to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\splits\train_augmented_only.jsonl
+2026-04-08 13:25:17,483 - INFO - [run_id=01a7bab0] Saved expanded training dataset to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\splits\train_expanded.jsonl
+2026-04-08 13:25:32,619 - INFO - [run_id=2b9b1c7f] Starting training flow for model 'classic'
+2026-04-08 13:25:32,627 - INFO - Using 5-fold Stratified CV (min class count: 21)
+2026-04-08 13:25:32,627 - INFO - Training Random Forest...
+2026-04-08 13:25:33,564 - INFO - Random Forest Mean Macro F1-score: 0.7109
+2026-04-08 13:25:33,565 - INFO - Training Logistic Regression...
+2026-04-08 13:25:33,684 - INFO - Logistic Regression Mean Macro F1-score: 0.7975
+2026-04-08 13:25:33,685 - INFO - Training SVM...
+2026-04-08 13:25:33,877 - INFO - SVM Mean Macro F1-score: 0.8212
+2026-04-08 13:25:33,878 - INFO - Training Naive Bayes...
+2026-04-08 13:25:33,921 - INFO - Naive Bayes Mean Macro F1-score: 0.7387
+2026-04-08 13:25:33,921 - INFO - Training Gradient Boosting...
+2026-04-08 13:25:40,078 - INFO - Gradient Boosting Mean Macro F1-score: 0.7937
+2026-04-08 13:25:40,078 - INFO - Training KNN...
+2026-04-08 13:25:40,120 - INFO - KNN Mean Macro F1-score: 0.6292
+2026-04-08 13:25:40,177 - INFO - Best model selected and refit on training split. Mean Macro F1-score: 0.8212
+2026-04-08 13:25:40,188 - INFO - Best model and label encoder saved successfully.
+2026-04-08 13:25:40,188 - INFO - [run_id=2b9b1c7f] Model trained successfully.
+2026-04-08 13:25:40,214 - INFO - [run_id=2b9b1c7f] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\classic\20260408-132540-2b9b1c7f
+2026-04-08 13:25:40,214 - INFO - [run_id=2b9b1c7f] Holdout metrics - accuracy: 0.8000 | macro_f1: 0.7979 | weighted_f1: 0.7978
+2026-04-08 13:25:40,215 - INFO - [run_id=2b9b1c7f] Training flow completed for model 'classic'
+2026-04-08 13:29:36,686 - INFO - [run_id=6b7e1211] Starting evaluation flow for model 'classic'
+2026-04-08 13:29:36,687 - INFO - Loading saved model and label encoder...
+2026-04-08 13:29:36,723 - INFO - Model and label encoder loaded successfully.
+2026-04-08 13:29:36,745 - INFO - [run_id=6b7e1211] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\classic\20260408-132936-6b7e1211
+2026-04-08 13:29:36,745 - INFO - [run_id=6b7e1211] Holdout metrics - accuracy: 0.8000 | macro_f1: 0.7979 | weighted_f1: 0.7978
+2026-04-08 13:29:36,745 - INFO - [run_id=6b7e1211] Evaluation completed for model 'classic' on holdout split.
+2026-04-08 13:31:43,246 - INFO - Loading saved model and label encoder...
+2026-04-08 13:31:43,250 - INFO - Model and label encoder loaded successfully.
+2026-04-08 13:35:17,407 - INFO - Loading saved model and label encoder...
+2026-04-08 13:35:17,417 - INFO - Model and label encoder loaded successfully.
+2026-04-08 18:18:07,369 - INFO - [run_id=f9f80ebf] Preparing dataset splits from C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\intent-detection-train.jsonl
+2026-04-08 18:18:07,434 - INFO - [run_id=f9f80ebf] train: rows=232 intents=11 min_class=17 max_class=26
+2026-04-08 18:18:07,435 - INFO - [run_id=f9f80ebf] validation: rows=34 intents=11 min_class=3 max_class=4
+2026-04-08 18:18:07,436 - INFO - [run_id=f9f80ebf] test: rows=67 intents=11 min_class=5 max_class=8
+2026-04-08 18:18:07,437 - INFO - [run_id=f9f80ebf] Saved splits to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\splits
+2026-04-08 18:18:16,972 - INFO - [run_id=5485c610] Expanding training dataset from C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\splits\train.jsonl
+2026-04-08 18:18:17,013 - INFO - [run_id=5485c610] Leakage check (exact normalized overlap with test): 0
+2026-04-08 18:18:17,014 - INFO - [run_id=5485c610] Generated samples by label: {'ask_accommodation': 9, 'ask_gpa': 5, 'ask_deadline': 5, 'ask_schedule': 5, 'ask_location': 5, 'ask_registration': 5, 'goodbye': 5, 'ask_courses': 5, 'greeting': 5, 'ask_tuition': 5}
+2026-04-08 18:18:17,015 - INFO - [run_id=5485c610] Expanded dataset rows=286 (original=232, generated=54)
+2026-04-08 18:18:17,015 - INFO - [run_id=5485c610] Saved augmented-only dataset to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\splits\train_augmented_only.jsonl
+2026-04-08 18:18:17,015 - INFO - [run_id=5485c610] Saved expanded training dataset to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\data\splits\train_expanded.jsonl
+2026-04-08 18:18:26,817 - INFO - [run_id=d045eace] Starting training flow for model 'classic'
+2026-04-08 18:18:26,822 - INFO - Using 5-fold Stratified CV (min class count: 26)
+2026-04-08 18:18:26,822 - INFO - Training Random Forest...
+2026-04-08 18:18:27,665 - INFO - Random Forest Mean Macro F1-score: 0.8074
+2026-04-08 18:18:27,666 - INFO - Training Logistic Regression...
+2026-04-08 18:18:27,779 - INFO - Logistic Regression Mean Macro F1-score: 0.8462
+2026-04-08 18:18:27,779 - INFO - Training SVM...
+2026-04-08 18:18:28,053 - INFO - SVM Mean Macro F1-score: 0.8665
+2026-04-08 18:18:28,053 - INFO - Training Naive Bayes...
+2026-04-08 18:18:28,093 - INFO - Naive Bayes Mean Macro F1-score: 0.8291
+2026-04-08 18:18:28,094 - INFO - Training Gradient Boosting...
+2026-04-08 18:18:34,404 - INFO - Gradient Boosting Mean Macro F1-score: 0.8392
+2026-04-08 18:18:34,405 - INFO - Training KNN...
+2026-04-08 18:18:34,447 - INFO - KNN Mean Macro F1-score: 0.6994
+2026-04-08 18:18:34,520 - INFO - Best model selected and refit on training split. Mean Macro F1-score: 0.8665
+2026-04-08 18:18:34,531 - INFO - Best model and label encoder saved successfully.
+2026-04-08 18:18:34,532 - INFO - [run_id=d045eace] Model trained successfully.
+2026-04-08 18:18:34,555 - INFO - [run_id=d045eace] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\classic\20260408-181834-d045eace
+2026-04-08 18:18:34,555 - INFO - [run_id=d045eace] Holdout metrics - accuracy: 0.8209 | macro_f1: 0.8207 | weighted_f1: 0.8251
+2026-04-08 18:18:34,555 - INFO - [run_id=d045eace] Training flow completed for model 'classic'
+2026-04-08 18:24:07,155 - INFO - [run_id=ec3ba2be] Starting evaluation flow for model 'classic'
+2026-04-08 18:24:07,156 - INFO - Loading saved model and label encoder...
+2026-04-08 18:24:07,194 - INFO - Model and label encoder loaded successfully.
+2026-04-08 18:24:07,222 - INFO - [run_id=ec3ba2be] Structured evaluation artifacts saved to C:\Users\obada\Desktop\Intent-Detection-for-Travel-Chatbots-main\outputs\evaluations\classic\20260408-182407-ec3ba2be
+2026-04-08 18:24:07,222 - INFO - [run_id=ec3ba2be] Holdout metrics - accuracy: 0.8209 | macro_f1: 0.8207 | weighted_f1: 0.8251
+2026-04-08 18:24:07,223 - INFO - [run_id=ec3ba2be] Evaluation completed for model 'classic' on holdout split.
+2026-04-08 18:24:57,330 - INFO - Loading saved model and label encoder...
+2026-04-08 18:24:57,334 - INFO - Model and label encoder loaded successfully.
+2026-04-08 18:26:19,153 - INFO - Loading saved model and label encoder...
+2026-04-08 18:26:19,159 - INFO - Model and label encoder loaded successfully.
+2026-04-09 17:00:40,604 - INFO - Loading saved model and label encoder...
+2026-04-09 17:00:40,646 - INFO - Model and label encoder loaded successfully.
+2026-04-09 17:03:58,446 - INFO - Loading saved model and label encoder...
+2026-04-09 17:03:58,455 - INFO - Model and label encoder loaded successfully.
+2026-04-09 17:19:59,191 - INFO - Loading saved model and label encoder...
+2026-04-09 17:19:59,200 - INFO - Model and label encoder loaded successfully.
+2026-04-09 17:48:00,218 - INFO - Loading saved model and label encoder...
+2026-04-09 17:48:00,230 - INFO - Model and label encoder loaded successfully.
+2026-04-09 17:57:39,431 - INFO - Loading saved model and label encoder...
+2026-04-09 17:57:39,442 - INFO - Model and label encoder loaded successfully.

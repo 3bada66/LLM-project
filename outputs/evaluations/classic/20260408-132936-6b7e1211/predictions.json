@@ -1,0 +1,392 @@
+[
+  {
+    "text": "How do I submit a complaint to the student affairs office?",
+    "true_label": "ask_contact",
+    "predicted_label": "ask_location",
+    "is_correct": false
+  },
+  {
+    "text": "How do I contact the disability services office?",
+    "true_label": "ask_contact",
+    "predicted_label": "ask_contact",
+    "is_correct": true
+  },
+  {
+    "text": "What is the contact number for campus security?",
+    "true_label": "ask_contact",
+    "predicted_label": "ask_contact",
+    "is_correct": true
+  },
+  {
+    "text": "Good day, I need assistance with registration.",
+    "true_label": "greeting",
+    "predicted_label": "greeting",
+    "is_correct": true
+  },
+  {
+    "text": "I need help with course enrollment, who should I contact?",
+    "true_label": "ask_registration",
+    "predicted_label": "ask_contact",
+    "is_correct": false
+  },
+  {
+    "text": "What is the process to request a room change?",
+    "true_label": "ask_accommodation",
+    "predicted_label": "ask_registration",
+    "is_correct": false
+  },
+  {
+    "text": "When are office hours for the registrar?",
+    "true_label": "ask_schedule",
+    "predicted_label": "ask_schedule",
+    "is_correct": true
+  },
+  {
+    "text": "What is the deadline for adding or dropping a course?",
+    "true_label": "ask_deadline",
+    "predicted_label": "ask_deadline",
+    "is_correct": true
+  },
+  {
+    "text": "How do I appeal a housing assignment I was given?",
+    "true_label": "ask_accommodation",
+    "predicted_label": "ask_accommodation",
+    "is_correct": true
+  },
+  {
+    "text": "Where is the main library on campus?",
+    "true_label": "ask_location",
+    "predicted_label": "ask_location",
+    "is_correct": true
+  },
+  {
+    "text": "What is the difference between cumulative and semester GPA?",
+    "true_label": "ask_gpa",
+    "predicted_label": "ask_courses",
+    "is_correct": false
+  },
+  {
+    "text": "What time does Professor Smith's class begin?",
+    "true_label": "ask_schedule",
+    "predicted_label": "ask_schedule",
+    "is_correct": true
+  },
+  {
+    "text": "Hi there, I'm looking for information about the university.",
+    "true_label": "greeting",
+    "predicted_label": "greeting",
+    "is_correct": true
+  },
+  {
+    "text": "I'll take it from here. Thank you, bye.",
+    "true_label": "goodbye",
+    "predicted_label": "goodbye",
+    "is_correct": true
+  },
+  {
+    "text": "Where is the registrar's office located?",
+    "true_label": "ask_location",
+    "predicted_label": "ask_location",
+    "is_correct": true
+  },
+  {
+    "text": "Is there a fee for paying tuition with a credit card?",
+    "true_label": "ask_tuition",
+    "predicted_label": "ask_tuition",
+    "is_correct": true
+  },
+  {
+    "text": "What is the email address for the bursar's office?",
+    "true_label": "ask_contact",
+    "predicted_label": "ask_contact",
+    "is_correct": true
+  },
+  {
+    "text": "What is the meeting time for the economics seminar?",
+    "true_label": "ask_schedule",
+    "predicted_label": "ask_schedule",
+    "is_correct": true
+  },
+  {
+    "text": "Hi, I was wondering if you could help me.",
+    "true_label": "greeting",
+    "predicted_label": "greeting",
+    "is_correct": true
+  },
+  {
+    "text": "Can I get a refund if I withdraw from a course?",
+    "true_label": "ask_tuition",
+    "predicted_label": "ask_registration",
+    "is_correct": false
+  },
+  {
+    "text": "I'm all set now. Thanks and bye.",
+    "true_label": "goodbye",
+    "predicted_label": "goodbye",
+    "is_correct": true
+  },
+  {
+    "text": "What are the rules about cooking in dormitory rooms?",
+    "true_label": "ask_accommodation",
+    "predicted_label": "ask_accommodation",
+    "is_correct": true
+  },
+  {
+    "text": "Will a W on my transcript affect my GPA?",
+    "true_label": "ask_gpa",
+    "predicted_label": "ask_gpa",
+    "is_correct": true
+  },
+  {
+    "text": "How do I request a tuition receipt for tax purposes?",
+    "true_label": "ask_tuition",
+    "predicted_label": "ask_tuition",
+    "is_correct": true
+  },
+  {
+    "text": "What time does registration open for next semester?",
+    "true_label": "ask_schedule",
+    "predicted_label": "ask_registration",
+    "is_correct": false
+  },
+  {
+    "text": "Can I take classes at another university and transfer the credits?",
+    "true_label": "ask_registration",
+    "predicted_label": "ask_registration",
+    "is_correct": true
+  },
+  {
+    "text": "How early should I apply to secure a spot in student housing?",
+    "true_label": "ask_accommodation",
+    "predicted_label": "ask_accommodation",
+    "is_correct": true
+  },
+  {
+    "text": "Are there single rooms available in the dormitories?",
+    "true_label": "ask_accommodation",
+    "predicted_label": "ask_accommodation",
+    "is_correct": true
+  },
+  {
+    "text": "What is the deadline for requesting a transcript?",
+    "true_label": "ask_deadline",
+    "predicted_label": "ask_deadline",
+    "is_correct": true
+  },
+  {
+    "text": "Can I take an extra course beyond my required curriculum?",
+    "true_label": "ask_courses",
+    "predicted_label": "ask_courses",
+    "is_correct": true
+  },
+  {
+    "text": "What advanced courses are available in the biology department?",
+    "true_label": "ask_courses",
+    "predicted_label": "ask_courses",
+    "is_correct": true
+  },
+  {
+    "text": "How do I check my current GPA on the student portal?",
+    "true_label": "ask_gpa",
+    "predicted_label": "ask_gpa",
+    "is_correct": true
+  },
+  {
+    "text": "When does early registration open for seniors?",
+    "true_label": "ask_registration",
+    "predicted_label": "ask_schedule",
+    "is_correct": false
+  },
+  {
+    "text": "Is there a pharmacy near the student health center?",
+    "true_label": "ask_location",
+    "predicted_label": "ask_location",
+    "is_correct": true
+  },
+  {
+    "text": "How do I know which courses transfer from my previous school?",
+    "true_label": "ask_courses",
+    "predicted_label": "ask_courses",
+    "is_correct": true
+  },
+  {
+    "text": "Can I get an unofficial GPA report from the registrar?",
+    "true_label": "ask_gpa",
+    "predicted_label": "ask_gpa",
+    "is_correct": true
+  },
+  {
+    "text": "Who should I contact about a lost student ID?",
+    "true_label": "ask_contact",
+    "predicted_label": "ask_contact",
+    "is_correct": true
+  },
+  {
+    "text": "Who do I contact if I have a roommate conflict?",
+    "true_label": "ask_contact",
+    "predicted_label": "ask_contact",
+    "is_correct": true
+  },
+  {
+    "text": "Can you tell me the schedule for the fall semester?",
+    "true_label": "ask_schedule",
+    "predicted_label": "ask_schedule",
+    "is_correct": true
+  },
+  {
+    "text": "What is the schedule for final exams this term?",
+    "true_label": "ask_schedule",
+    "predicted_label": "ask_deadline",
+    "is_correct": false
+  },
+  {
+    "text": "What is the tuition rate for online courses?",
+    "true_label": "ask_tuition",
+    "predicted_label": "ask_tuition",
+    "is_correct": true
+  },
+  {
+    "text": "Hi there, I just enrolled and need some direction.",
+    "true_label": "greeting",
+    "predicted_label": "greeting",
+    "is_correct": true
+  },
+  {
+    "text": "Can I audit a class without getting credit?",
+    "true_label": "ask_registration",
+    "predicted_label": "ask_schedule",
+    "is_correct": false
+  },
+  {
+    "text": "When is the last day to appeal a grade?",
+    "true_label": "ask_deadline",
+    "predicted_label": "ask_deadline",
+    "is_correct": true
+  },
+  {
+    "text": "Thanks so much. I will follow up if I need more help.",
+    "true_label": "goodbye",
+    "predicted_label": "goodbye",
+    "is_correct": true
+  },
+  {
+    "text": "What are the important academic deadlines for this term?",
+    "true_label": "ask_deadline",
+    "predicted_label": "ask_schedule",
+    "is_correct": false
+  },
+  {
+    "text": "Thank you, that was very helpful. Goodbye.",
+    "true_label": "goodbye",
+    "predicted_label": "goodbye",
+    "is_correct": true
+  },
+  {
+    "text": "Are there any scholarships that cover full tuition?",
+    "true_label": "ask_tuition",
+    "predicted_label": "ask_tuition",
+    "is_correct": true
+  },
+  {
+    "text": "What is the deadline to register for graduation?",
+    "true_label": "ask_deadline",
+    "predicted_label": "ask_deadline",
+    "is_correct": true
+  },
+  {
+    "text": "That is everything I needed. Thank you.",
+    "true_label": "goodbye",
+    "predicted_label": "goodbye",
+    "is_correct": true
+  },
+  {
+    "text": "How do I find out which electives are available for my major?",
+    "true_label": "ask_courses",
+    "predicted_label": "ask_courses",
+    "is_correct": true
+  },
+  {
+    "text": "Is there a coffee shop near the library?",
+    "true_label": "ask_location",
+    "predicted_label": "ask_location",
+    "is_correct": true
+  },
+  {
+    "text": "What happens if I miss the registration window?",
+    "true_label": "ask_registration",
+    "predicted_label": "ask_accommodation",
+    "is_correct": false
+  },
+  {
+    "text": "Which building are the science labs in?",
+    "true_label": "ask_location",
+    "predicted_label": "ask_location",
+    "is_correct": true
+  },
+  {
+    "text": "Is my major GPA calculated separately from my overall GPA?",
+    "true_label": "ask_gpa",
+    "predicted_label": "ask_gpa",
+    "is_correct": true
+  },
+  {
+    "text": "Good morning, I have a question.",
+    "true_label": "greeting",
+    "predicted_label": "greeting",
+    "is_correct": true
+  },
+  {
+    "text": "What courses count toward my general education requirements?",
+    "true_label": "ask_courses",
+    "predicted_label": "ask_gpa",
+    "is_correct": false
+  },
+  {
+    "text": "I am satisfied with the answer. Goodbye.",
+    "true_label": "goodbye",
+    "predicted_label": "greeting",
+    "is_correct": false
+  },
+  {
+    "text": "What happens if I miss the tuition payment deadline?",
+    "true_label": "ask_tuition",
+    "predicted_label": "ask_tuition",
+    "is_correct": true
+  },
+  {
+    "text": "How do I find out if a course is being offered next semester?",
+    "true_label": "ask_courses",
+    "predicted_label": "ask_courses",
+    "is_correct": true
+  },
+  {
+    "text": "Can I register for a course from another department?",
+    "true_label": "ask_registration",
+    "predicted_label": "ask_registration",
+    "is_correct": true
+  },
+  {
+    "text": "Where can I find the student health center?",
+    "true_label": "ask_location",
+    "predicted_label": "ask_location",
+    "is_correct": true
+  },
+  {
+    "text": "Hello, I need some guidance with my academic plan.",
+    "true_label": "greeting",
+    "predicted_label": "greeting",
+    "is_correct": true
+  },
+  {
+    "text": "What is the final exam submission deadline?",
+    "true_label": "ask_deadline",
+    "predicted_label": "ask_deadline",
+    "is_correct": true
+  },
+  {
+    "text": "How is my GPA calculated?",
+    "true_label": "ask_gpa",
+    "predicted_label": "ask_gpa",
+    "is_correct": true
+  }
+]

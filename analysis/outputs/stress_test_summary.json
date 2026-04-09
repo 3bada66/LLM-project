@@ -1,0 +1,17 @@
+{
+  "rows": 2347,
+  "labels": {
+    "ask_contact": 268,
+    "goodbye": 216,
+    "greeting": 215,
+    "ask_schedule": 211,
+    "ask_location": 211,
+    "ask_gpa": 211,
+    "ask_registration": 210,
+    "ask_tuition": 210,
+    "ask_deadline": 210,
+    "ask_courses": 210,
+    "ask_accommodation": 175
+  },
+  "dataset_path": "C:\\Users\\obada\\Desktop\\Intent-Detection-for-Travel-Chatbots-main\\data\\intent-detection-test-perturbed.jsonl"
+}

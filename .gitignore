@@ -1,0 +1,26 @@
+# Python caches/build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Local environments
+/.venv/
+/venv/
+/.python-version
+
+# Secrets — never commit
+.env
+*.env
+.env.local
+.env.*.local
+
+# Editor/OS noise
+.DS_Store
+Thumbs.db
+.devcontainer/
